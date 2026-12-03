@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T05:50:13.789Z",
+  "generatedAt": "2026-12-03T10:18:47.580Z",
   "trigger": "new-parent-products",
   "maxNewModels": 5,
   "pending": [
@@ -2451,6 +2451,2456 @@
       "reference": 4999,
       "url": "https://bikecloset.com/product/time-scylon-carbon-disc-frameset/?attribute_pa_color=s03-brilliant-red&attribute_pa_size=xxs",
       "detectedAt": "2026-11-27T18:14:33.973Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812725,
+      "productId": 1812724,
+      "name": "Q36.5 Y Summer Cap",
+      "price": 24,
+      "reference": 40,
+      "url": "https://bikecloset.com/product/q36-5-y-summer-cap/?attribute_pa_color=black&attribute_pa_size=onesize",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812721,
+      "productId": 1812720,
+      "name": "Q36.5 Woolf X Jersey",
+      "price": 142.8,
+      "reference": 238,
+      "url": "https://bikecloset.com/product/q36-5-woolf-x-jersey/?attribute_pa_color=australian-green&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812718,
+      "productId": 1812718,
+      "name": "Q36.5 Woolf Leg Warmer Australian Green M-L",
+      "price": 72,
+      "reference": 120,
+      "url": "https://bikecloset.com/product/q36-5-woolf-leg-warmer-australian-green-m-l/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812715,
+      "productId": 1812714,
+      "name": "Q36.5 Woolf Knee Warmer",
+      "price": 66,
+      "reference": 110,
+      "url": "https://bikecloset.com/product/q36-5-woolf-knee-warmer/?attribute_pa_color=australian-green&attribute_pa_size=m-l",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812711,
+      "productId": 1812710,
+      "name": "Q36.5 Woolf Arm Warmer",
+      "price": 42,
+      "reference": 70,
+      "url": "https://bikecloset.com/product/q36-5-woolf-arm-warmer/?attribute_pa_color=australian-green&attribute_pa_size=m-l",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812709,
+      "productId": 1812709,
+      "name": "Q36.5 Woolf 2.0 Bib Shorts Navy Blue M",
+      "price": 174,
+      "reference": 290,
+      "url": "https://bikecloset.com/product/q36-5-woolf-2-0-bib-shorts-navy-blue-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812708,
+      "productId": 1812708,
+      "name": "Q36.5 Winter Tights Women With Insert Black S",
+      "price": 145.8,
+      "reference": 243,
+      "url": "https://bikecloset.com/product/q36-5-winter-tights-women-with-insert-black-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812705,
+      "productId": 1812704,
+      "name": "Q36.5 Wind Shell",
+      "price": 42,
+      "reference": 70,
+      "url": "https://bikecloset.com/product/q36-5-wind-shell/?attribute_pa_color=black&attribute_pa_size=onesize",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812701,
+      "productId": 1812701,
+      "name": "Q36.5 Weathermap Summer Cap White/Ice One Size",
+      "price": 24,
+      "reference": 40,
+      "url": "https://bikecloset.com/product/q36-5-weathermap-summer-cap-white-ice-one-size/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812698,
+      "productId": 1812698,
+      "name": "Q36.5 Unique Summer Gloves Women Black S",
+      "price": 54,
+      "reference": 90,
+      "url": "https://bikecloset.com/product/q36-5-unique-summer-gloves-women-black-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812697,
+      "productId": 1812697,
+      "name": "Q36.5 Unique Pro Evo Bib Shorts Women Black S",
+      "price": 348,
+      "reference": 580,
+      "url": "https://bikecloset.com/product/q36-5-unique-pro-evo-bib-shorts-women-black-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812691,
+      "productId": 1812690,
+      "name": "Q36.5 Ultra Socks",
+      "price": 15.6,
+      "reference": 26,
+      "url": "https://bikecloset.com/product/q36-5-ultra-socks/?attribute_pa_color=black&attribute_pa_size=40-43",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812688,
+      "productId": 1812687,
+      "name": "Q36.5 Ultra Racing Stripe 19 Socks",
+      "price": 15.6,
+      "reference": 26,
+      "url": "https://bikecloset.com/product/q36-5-ultra-racing-stripe-19-socks/?attribute_pa_color=gravel-grey&attribute_pa_size=40-43",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812686,
+      "productId": 1812686,
+      "name": "Q36.5 Ultra Long Socks Sage Green 40-43",
+      "price": 15.6,
+      "reference": 26,
+      "url": "https://bikecloset.com/product/q36-5-ultra-long-socks-sage-green-40-43/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812683,
+      "productId": 1812683,
+      "name": "Q36.5 Termico Socks Olive Green 40-43",
+      "price": 18,
+      "reference": 30,
+      "url": "https://bikecloset.com/product/q36-5-termico-socks-olive-green-40-43/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812682,
+      "productId": 1812682,
+      "name": "Q36.5 Termico Overshoes Black 40-43",
+      "price": 90,
+      "reference": 150,
+      "url": "https://bikecloset.com/product/q36-5-termico-overshoes-black-40-43/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812679,
+      "productId": 1812679,
+      "name": "Q36.5 Tank Top Pink XS-S",
+      "price": 37.2,
+      "reference": 62,
+      "url": "https://bikecloset.com/product/q36-5-tank-top-pink-xs-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812676,
+      "productId": 1812675,
+      "name": "Q36.5 Super Termico Socks",
+      "price": 19.8,
+      "reference": 33,
+      "url": "https://bikecloset.com/product/q36-5-super-termico-socks/?attribute_pa_color=australian-green&attribute_pa_size=40-43",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812674,
+      "productId": 1812674,
+      "name": "Q36.5 Super Termico Gloves Black M",
+      "price": 90,
+      "reference": 150,
+      "url": "https://bikecloset.com/product/q36-5-super-termico-gloves-black-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812670,
+      "productId": 1812670,
+      "name": "Q36.5 Sun&Air Knee Cover Navy Blue XS-S",
+      "price": 42,
+      "reference": 70,
+      "url": "https://bikecloset.com/product/q36-5-sunair-knee-cover-navy-blue-xs-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812669,
+      "productId": 1812669,
+      "name": "Q36.5 Sun&Air Arm Cover Navy Blue XS-S",
+      "price": 33,
+      "reference": 55,
+      "url": "https://bikecloset.com/product/q36-5-sunair-arm-cover-navy-blue-xs-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812667,
+      "productId": 1812666,
+      "name": "Q36.5 Summer Headband",
+      "price": 16.8,
+      "reference": 28,
+      "url": "https://bikecloset.com/product/q36-5-summer-headband/?attribute_pa_color=black&attribute_pa_size=onesize",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812664,
+      "productId": 1812664,
+      "name": "Q36.5 Summer Cap L1 Felix One Size",
+      "price": 17.4,
+      "reference": 29,
+      "url": "https://bikecloset.com/product/q36-5-summer-cap-l1-felix-one-size/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812663,
+      "productId": 1812663,
+      "name": "Q36.5 Sottocasco Hat Navy Blue One Size",
+      "price": 33,
+      "reference": 55,
+      "url": "https://bikecloset.com/product/q36-5-sottocasco-hat-navy-blue-one-size/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812662,
+      "productId": 1812662,
+      "name": "Q36.5 Smart Protector Navy Blue One Size",
+      "price": 40.8,
+      "reference": 68,
+      "url": "https://bikecloset.com/product/q36-5-smart-protector-navy-blue-one-size/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812659,
+      "productId": 1812659,
+      "name": "Q36.5 Signature T-Shirt Women Grey S",
+      "price": 42,
+      "reference": 70,
+      "url": "https://bikecloset.com/product/q36-5-signature-t-shirt-women-grey-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812656,
+      "productId": 1812654,
+      "name": "Q36.5 Signature Summer Cap",
+      "price": 24,
+      "reference": 40,
+      "url": "https://bikecloset.com/product/q36-5-signature-summer-cap/?attribute_pa_color=black&attribute_pa_size=onesize",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812649,
+      "productId": 1812649,
+      "name": "Q36.5 Rain Winter Gloves Poppy Orange M",
+      "price": 51,
+      "reference": 85,
+      "url": "https://bikecloset.com/product/q36-5-rain-winter-gloves-poppy-orange-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812643,
+      "productId": 1812642,
+      "name": "Q36.5 Rain Shell Vest",
+      "price": 144,
+      "reference": 240,
+      "url": "https://bikecloset.com/product/q36-5-rain-shell-vest/?attribute_pa_color=black&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812633,
+      "productId": 1812632,
+      "name": "Q36.5 Rain Shell Jacket",
+      "price": 258,
+      "reference": 430,
+      "url": "https://bikecloset.com/product/q36-5-rain-shell-jacket/?attribute_pa_color=black&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812623,
+      "productId": 1812623,
+      "name": "Q36.5 Rain Overpants Black M",
+      "price": 228,
+      "reference": 380,
+      "url": "https://bikecloset.com/product/q36-5-rain-overpants-black-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812621,
+      "productId": 1812621,
+      "name": "Q36.5 Rain Neoprene Gloves Black L",
+      "price": 54,
+      "reference": 90,
+      "url": "https://bikecloset.com/product/q36-5-rain-neoprene-gloves-black-l/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812617,
+      "productId": 1812616,
+      "name": "Q36.5 R2 Y Long Sleeve Jersey",
+      "price": 150.6,
+      "reference": 251,
+      "url": "https://bikecloset.com/product/q36-5-r2-y-long-sleeve-jersey/?attribute_pa_color=black&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812610,
+      "productId": 1812609,
+      "name": "Q36.5 R2 Y Jersey",
+      "price": 102,
+      "reference": 170,
+      "url": "https://bikecloset.com/product/q36-5-r2-y-jersey/?attribute_pa_color=black&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812608,
+      "productId": 1812608,
+      "name": "Q36.5 R2 Signature Long Sleeve Jersey Dark Grey M",
+      "price": 150.6,
+      "reference": 251,
+      "url": "https://bikecloset.com/product/q36-5-r2-signature-long-sleeve-jersey-dark-grey-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812607,
+      "productId": 1812607,
+      "name": "Q36.5 R. Vest Protection S",
+      "price": 157.8,
+      "reference": 263,
+      "url": "https://bikecloset.com/product/q36-5-r-vest-protection-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812605,
+      "productId": 1812605,
+      "name": "Q36.5 Nibali Shark Socks Black 40-43",
+      "price": 15.6,
+      "reference": 26,
+      "url": "https://bikecloset.com/product/q36-5-nibali-shark-socks-black-40-43/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812602,
+      "productId": 1812600,
+      "name": "Q36.5 Master Bib Shorts",
+      "price": 126,
+      "reference": 210,
+      "url": "https://bikecloset.com/product/q36-5-master-bib-shorts/?attribute_pa_color=chambray-blue&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812599,
+      "productId": 1812599,
+      "name": "Q36.5 Jersey Short Sleeve Woolf M",
+      "price": 139.2,
+      "reference": 232,
+      "url": "https://bikecloset.com/product/q36-5-jersey-short-sleeve-woolf-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812596,
+      "productId": 1812596,
+      "name": "Q36.5 R2 Giorgina Jersey M",
+      "price": 102,
+      "reference": 170,
+      "url": "https://bikecloset.com/product/q36-5-r2-giorgina-jersey-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812595,
+      "productId": 1812595,
+      "name": "Q36.5 Jersey Short Sleeve R2 Jungle M",
+      "price": 102,
+      "reference": 170,
+      "url": "https://bikecloset.com/product/q36-5-jersey-short-sleeve-r2-jungle-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812594,
+      "productId": 1812594,
+      "name": "Q36.5 R. Shell Protection Black M",
+      "price": 249.6,
+      "reference": 416,
+      "url": "https://bikecloset.com/product/q36-5-r-shell-protection-black-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812587,
+      "productId": 1812586,
+      "name": "Q36.5 Jersey Short Sleeve L1 Woman Pinstripe X",
+      "price": 118.8,
+      "reference": 198,
+      "url": "https://bikecloset.com/product/q36-5-jersey-short-sleeve-l1-woman-pinstripe-x/?attribute_pa_color=cobalto&attribute_pa_size=s",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812585,
+      "productId": 1812585,
+      "name": "Q36.5 Long Sleeve Jersey Women Navy Blue S",
+      "price": 150.6,
+      "reference": 251,
+      "url": "https://bikecloset.com/product/q36-5-long-sleeve-jersey-women-navy-blue-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812583,
+      "productId": 1812583,
+      "name": "Q36.5 Jersey Short Sleeve G1 Woman Ginkgo S",
+      "price": 102,
+      "reference": 170,
+      "url": "https://bikecloset.com/product/q36-5-jersey-short-sleeve-g1-woman-ginkgo-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812582,
+      "productId": 1812582,
+      "name": "Q36.5 Jersey Short Sleeve Seta Green M",
+      "price": 157.8,
+      "reference": 263,
+      "url": "https://bikecloset.com/product/q36-5-jersey-short-sleeve-seta-green-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812581,
+      "productId": 1812581,
+      "name": "Q36.5 Intimo Bra Pink XS-S",
+      "price": 22.8,
+      "reference": 38,
+      "url": "https://bikecloset.com/product/q36-5-intimo-bra-pink-xs-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812579,
+      "productId": 1812578,
+      "name": "Q36.5 Jersey Short Sleeve R2 Globe Trotter",
+      "price": 102,
+      "reference": 170,
+      "url": "https://bikecloset.com/product/q36-5-jersey-short-sleeve-r2-globe-trotter/?attribute_pa_color=blue&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812573,
+      "productId": 1812572,
+      "name": "Q36.5 Hybrid Que Long Sleeve Jersey",
+      "price": 174,
+      "reference": 290,
+      "url": "https://bikecloset.com/product/q36-5-hybrid-que-long-sleeve-jersey/?attribute_pa_color=australian-green&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812564,
+      "productId": 1812563,
+      "name": "Q36.5 Jersey Short Sleeve L1 Pinstripe X",
+      "price": 126.6,
+      "reference": 211,
+      "url": "https://bikecloset.com/product/q36-5-jersey-short-sleeve-l1-pinstripe-x/?attribute_pa_color=avio&attribute_pa_size=s",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812559,
+      "productId": 1812558,
+      "name": "Q36.5 Hybrid Gloves",
+      "price": 60,
+      "reference": 100,
+      "url": "https://bikecloset.com/product/q36-5-hybrid-gloves/?attribute_pa_size=l",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812555,
+      "productId": 1812555,
+      "name": "Q36.5 Jersey Short Sleeve G1 Woman Flamingo M",
+      "price": 102,
+      "reference": 170,
+      "url": "https://bikecloset.com/product/q36-5-jersey-short-sleeve-g1-woman-flamingo-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812554,
+      "productId": 1812554,
+      "name": "Q36.5 Gregarius Winter Bib Tights Women Black S",
+      "price": 186,
+      "reference": 310,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-winter-bib-tights-women-black-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812552,
+      "productId": 1812552,
+      "name": "Q36.5 Interval Termica Winter Jacket Fluo Green M",
+      "price": 356.4,
+      "reference": 594,
+      "url": "https://bikecloset.com/product/q36-5-interval-termica-winter-jacket-fluo-green-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812550,
+      "productId": 1812550,
+      "name": "Q36.5 Hybrid Leg Warmer Nautica Blue M-L",
+      "price": 72,
+      "reference": 120,
+      "url": "https://bikecloset.com/product/q36-5-hybrid-leg-warmer-nautica-blue-m-l/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812548,
+      "productId": 1812548,
+      "name": "Q36.5 Gregarius Pro Vaccaboia Jersey Black S",
+      "price": 114,
+      "reference": 190,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-pro-vaccaboia-jersey-black-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812544,
+      "productId": 1812541,
+      "name": "Q36.5 Gregarius Pro Signature Jersey Women",
+      "price": 103.2,
+      "reference": 172,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-pro-signature-jersey-women/?attribute_pa_color=arcobaleno-white&attribute_pa_size=s",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812542,
+      "productId": 1812540,
+      "name": "Q36.5 Hybrid Arm Warmer",
+      "price": 42,
+      "reference": 70,
+      "url": "https://bikecloset.com/product/q36-5-hybrid-arm-warmer/?attribute_pa_color=ice-grey&attribute_pa_size=m-l",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812536,
+      "productId": 1812535,
+      "name": "Q36.5 Gregarius Pro QLAB Jersey",
+      "price": 103.2,
+      "reference": 172,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-pro-qlab-jersey/?attribute_pa_color=green&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812534,
+      "productId": 1812534,
+      "name": "Q36.5 Gregarius Winter Bib Tights Black M",
+      "price": 186,
+      "reference": 310,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-winter-bib-tights-black-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812531,
+      "productId": 1812531,
+      "name": "Q36.5 Gregarius Pro Nibali Nazionale Light Blue M",
+      "price": 114,
+      "reference": 190,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-pro-nibali-nazionale-light-blue-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812527,
+      "productId": 1812526,
+      "name": "Q36.5 Gregarius Pro Team Off-Road Jersey",
+      "price": 114,
+      "reference": 190,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-pro-team-off-road-jersey/?attribute_pa_color=gold-black&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812645,
+      "productId": 1812523,
+      "name": "Q36.5 Rain Toecover",
+      "price": 48,
+      "reference": 80,
+      "url": "https://bikecloset.com/product/q36-5-rain-toecover/?attribute_pa_color=black&attribute_pa_size=40-43",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812513,
+      "productId": 1812513,
+      "name": "Q36.5 Rain Shell Aero Jersey L",
+      "price": 258,
+      "reference": 430,
+      "url": "https://bikecloset.com/product/q36-5-rain-shell-aero-jersey-l/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812518,
+      "productId": 1812512,
+      "name": "Q36.5 Gregarius Pro Evo Signature Jersey",
+      "price": 120,
+      "reference": 200,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-pro-evo-signature-jersey/?attribute_pa_color=black&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812507,
+      "productId": 1812505,
+      "name": "Q36.5 Gregarius Pro Signature Jersey",
+      "price": 114,
+      "reference": 190,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-pro-signature-jersey/?attribute_pa_color=black&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812503,
+      "productId": 1812503,
+      "name": "Q36.5 Rain Cap Poppy Orange One Size",
+      "price": 40.8,
+      "reference": 68,
+      "url": "https://bikecloset.com/product/q36-5-rain-cap-poppy-orange-one-size/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812501,
+      "productId": 1812501,
+      "name": "Q36.5 R2 Y Good Vibes 2.0 Jersey Black M",
+      "price": 102,
+      "reference": 170,
+      "url": "https://bikecloset.com/product/q36-5-r2-y-good-vibes-2-0-jersey-black-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812500,
+      "productId": 1812500,
+      "name": "Q36.5 Gregarius Pro Evo Nibali Jersey Ice Grey M",
+      "price": 120,
+      "reference": 200,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-pro-evo-nibali-jersey-ice-grey-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812499,
+      "productId": 1812499,
+      "name": "Q36.5 Rain Overshoes White 40-43",
+      "price": 84,
+      "reference": 140,
+      "url": "https://bikecloset.com/product/q36-5-rain-overshoes-white-40-43/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812496,
+      "productId": 1812496,
+      "name": "Q36.5 R2 Flower Leaves Autumn Jersey M",
+      "price": 102,
+      "reference": 170,
+      "url": "https://bikecloset.com/product/q36-5-r2-flower-leaves-autumn-jersey-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812495,
+      "productId": 1812495,
+      "name": "Q36.5 Gregarius Pro Cycling Team Jersey 2026 L",
+      "price": 113.99,
+      "reference": 189.99,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-pro-cycling-team-jersey-2026-l/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812494,
+      "productId": 1812494,
+      "name": "Q36.5 Pinstripe X Long Sleeve Jersey Fluo Green M",
+      "price": 142.8,
+      "reference": 238,
+      "url": "https://bikecloset.com/product/q36-5-pinstripe-x-long-sleeve-jersey-fluo-green-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812493,
+      "productId": 1812493,
+      "name": "Q36.5 Racing Stripes Summer Cap Precision Red One Size",
+      "price": 24,
+      "reference": 40,
+      "url": "https://bikecloset.com/product/q36-5-racing-stripes-summer-cap-precision-red-one-size/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812488,
+      "productId": 1812488,
+      "name": "Q36.5 Neck Warmer & Headband Australian Green One Size",
+      "price": 33,
+      "reference": 55,
+      "url": "https://bikecloset.com/product/q36-5-neck-warmer-headband-australian-green-one-size/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812489,
+      "productId": 1812485,
+      "name": "Q36.5 Gregarius Pro Big Logo Jersey Women",
+      "price": 114,
+      "reference": 190,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-pro-big-logo-jersey-women/?attribute_pa_color=fluo-yellow&attribute_pa_size=s",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812483,
+      "productId": 1812483,
+      "name": "Q36.5 Gregarius Pro Pure Sicily Jersey Women S",
+      "price": 114,
+      "reference": 190,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-pro-pure-sicily-jersey-women-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812484,
+      "productId": 1812479,
+      "name": "Q36.5 R2 Tiger Jersey",
+      "price": 102,
+      "reference": 170,
+      "url": "https://bikecloset.com/product/q36-5-r2-tiger-jersey/?attribute_pa_color=orange&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812474,
+      "productId": 1812474,
+      "name": "Q36.5 Gregarius Pro Fresco Jersey Women Purple M",
+      "price": 114,
+      "reference": 190,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-pro-fresco-jersey-women-purple-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812475,
+      "productId": 1812473,
+      "name": "Q36.5 Leggera Socks",
+      "price": 15.6,
+      "reference": 26,
+      "url": "https://bikecloset.com/product/q36-5-leggera-socks/?attribute_pa_color=black&attribute_pa_size=36-39",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812470,
+      "productId": 1812470,
+      "name": "Q36.5 R2 Ciclistino Jersey M",
+      "price": 102,
+      "reference": 170,
+      "url": "https://bikecloset.com/product/q36-5-r2-ciclistino-jersey-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812469,
+      "productId": 1812468,
+      "name": "Q36.5 Gregarius Pro Evo Racing Stripe Long Sleeve Jersey Women",
+      "price": 126,
+      "reference": 210,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-pro-evo-racing-stripe-long-sleeve-jersey-women/?attribute_pa_color=gravel-grey&attribute_pa_size=s",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812460,
+      "productId": 1812460,
+      "name": "Q36.5 Nibali Shark Summer Cap Black One Size",
+      "price": 24,
+      "reference": 40,
+      "url": "https://bikecloset.com/product/q36-5-nibali-shark-summer-cap-black-one-size/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812463,
+      "productId": 1812456,
+      "name": "Q36.5 Gregarius Pro Evo Camo Jersey Women",
+      "price": 120,
+      "reference": 200,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-pro-evo-camo-jersey-women/?attribute_pa_color=ice-grey&attribute_pa_size=s",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812458,
+      "productId": 1812454,
+      "name": "Q36.5 Jersey Short Sleeve R2 Y",
+      "price": 102,
+      "reference": 170,
+      "url": "https://bikecloset.com/product/q36-5-jersey-short-sleeve-r2-y/?attribute_pa_color=black&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812440,
+      "productId": 1812440,
+      "name": "Q36.5 Jersey Short Sleeve R2 Bull M",
+      "price": 102,
+      "reference": 170,
+      "url": "https://bikecloset.com/product/q36-5-jersey-short-sleeve-r2-bull-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812444,
+      "productId": 1812433,
+      "name": "Q36.5 Gregarius Pro Big Logo Jersey",
+      "price": 114,
+      "reference": 190,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-pro-big-logo-jersey/?attribute_pa_color=black&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812437,
+      "productId": 1812432,
+      "name": "Q36.5 Master Bib Shorts Women",
+      "price": 126,
+      "reference": 210,
+      "url": "https://bikecloset.com/product/q36-5-master-bib-shorts-women/?attribute_pa_color=black&attribute_pa_size=s",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812434,
+      "productId": 1812431,
+      "name": "Q36.5 Gregarius Pro Bib Shorts",
+      "price": 150.6,
+      "reference": 251,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-pro-bib-shorts/?attribute_pa_color=australian-green&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812430,
+      "productId": 1812430,
+      "name": "Q36.5 Jersey Short Sleeve G1 Woman Tarocco S",
+      "price": 102,
+      "reference": 170,
+      "url": "https://bikecloset.com/product/q36-5-jersey-short-sleeve-g1-woman-tarocco-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812427,
+      "productId": 1812427,
+      "name": "Q36.5 Jersey Short Sleeve G1 Woman Felix S",
+      "price": 102,
+      "reference": 170,
+      "url": "https://bikecloset.com/product/q36-5-jersey-short-sleeve-g1-woman-felix-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812425,
+      "productId": 1812425,
+      "name": "Q36.5 Jersey long sleeve Woolf Black M",
+      "price": 157.8,
+      "reference": 263,
+      "url": "https://bikecloset.com/product/q36-5-jersey-long-sleeve-woolf-black-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812419,
+      "productId": 1812419,
+      "name": "Q36.5 Jersey Short Sleeve R2 Tarocco M",
+      "price": 102,
+      "reference": 170,
+      "url": "https://bikecloset.com/product/q36-5-jersey-short-sleeve-r2-tarocco-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812420,
+      "productId": 1812418,
+      "name": "Q36.5 Hybrid Visor",
+      "price": 36,
+      "reference": 60,
+      "url": "https://bikecloset.com/product/q36-5-hybrid-visor/?attribute_pa_size=onesize",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812414,
+      "productId": 1812414,
+      "name": "Q36.5 Jersey Short Sleeve R2 Turquoise M",
+      "price": 102,
+      "reference": 170,
+      "url": "https://bikecloset.com/product/q36-5-jersey-short-sleeve-r2-turquoise-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812411,
+      "productId": 1812411,
+      "name": "Q36.5 Jersey Short Sleeve G1 Woman Japanese Garden S",
+      "price": 102,
+      "reference": 170,
+      "url": "https://bikecloset.com/product/q36-5-jersey-short-sleeve-g1-woman-japanese-garden-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812408,
+      "productId": 1812408,
+      "name": "Q36.5 Japan Socks White 40-43",
+      "price": 12.6,
+      "reference": 21,
+      "url": "https://bikecloset.com/product/q36-5-japan-socks-white-40-43/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812406,
+      "productId": 1812400,
+      "name": "Q36.5 Hybrid Knee Warmer",
+      "price": 66,
+      "reference": 110,
+      "url": "https://bikecloset.com/product/q36-5-hybrid-knee-warmer/?attribute_pa_color=ice-grey&attribute_pa_size=m-l",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812402,
+      "productId": 1812399,
+      "name": "Q36.5 Hybrid Vest",
+      "price": 142.8,
+      "reference": 238,
+      "url": "https://bikecloset.com/product/q36-5-hybrid-vest/?attribute_pa_color=black&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812396,
+      "productId": 1812396,
+      "name": "Q36.5 Hybrid Jacket Women’s Black S",
+      "price": 198,
+      "reference": 330,
+      "url": "https://bikecloset.com/product/q36-5-hybrid-jacket-womens-black-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812394,
+      "productId": 1812394,
+      "name": "Q36.5 Gregarius Winter Big Logo Jacket L",
+      "price": 258,
+      "reference": 430,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-winter-big-logo-jacket-l/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812393,
+      "productId": 1812390,
+      "name": "Q36.5 Gregarius Hybrid Signature Long Sleeve Jersey Women",
+      "price": 150.6,
+      "reference": 251,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-hybrid-signature-long-sleeve-jersey-women/?attribute_pa_color=affogato-brown&attribute_pa_size=s",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812391,
+      "productId": 1812388,
+      "name": "Q36.5 Gregarius Hybrid Vest",
+      "price": 138,
+      "reference": 230,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-hybrid-vest/?attribute_pa_color=brick-red&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812385,
+      "productId": 1812378,
+      "name": "Q36.5 Gregarius Pro Weathermap Jersey Women",
+      "price": 114,
+      "reference": 190,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-pro-weathermap-jersey-women/?attribute_pa_color=lime&attribute_pa_size=s",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812380,
+      "productId": 1812376,
+      "name": "Q36.5 Gregarius Winter Jacket",
+      "price": 258,
+      "reference": 430,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-winter-jacket/?attribute_pa_color=black&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812375,
+      "productId": 1812373,
+      "name": "Q36.5 Gregarius Hybrid Signature Long Sleeve Jersey",
+      "price": 156,
+      "reference": 260,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-hybrid-signature-long-sleeve-jersey/?attribute_pa_color=forest-green&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812369,
+      "productId": 1812369,
+      "name": "Q36.5 Gregarius Hybrid Light Weathermap Long Sleeve Jersey White/Ice M",
+      "price": 126,
+      "reference": 210,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-hybrid-light-weathermap-long-sleeve-jersey-white-ice-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812364,
+      "productId": 1812364,
+      "name": "Q36.5 Gregarius Hybrid Light Weathermap Long Sleeve Jersey Women White/Ice S",
+      "price": 126,
+      "reference": 210,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-hybrid-light-weathermap-long-sleeve-jersey-women-white-ice-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812365,
+      "productId": 1812362,
+      "name": "Q36.5 Gregarius Hybrid Light QLAB Long Sleeve Jersey",
+      "price": 126,
+      "reference": 210,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-hybrid-light-qlab-long-sleeve-jersey/?attribute_pa_color=ice-grey&attribute_pa_size=l",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812358,
+      "productId": 1812357,
+      "name": "Q36.5 Gregarius Pro Team Gelato Jersey",
+      "price": 114,
+      "reference": 190,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-pro-team-gelato-jersey/?attribute_pa_color=white&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812359,
+      "productId": 1812355,
+      "name": "Q36.5 Gregarius Hybrid Light QLAB Long Sleeve Jersey Women",
+      "price": 126,
+      "reference": 210,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-hybrid-light-qlab-long-sleeve-jersey-women/?attribute_pa_color=gazzetta-pink&attribute_pa_size=xs",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812350,
+      "productId": 1812350,
+      "name": "Q36.5 Gregarius Signature Sleeveless Jersey Olive Green L",
+      "price": 108,
+      "reference": 180,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-signature-sleeveless-jersey-olive-green-l/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812343,
+      "productId": 1812343,
+      "name": "Q36.5 Gregarius Pro Team Gelato Jersey Women White XS",
+      "price": 114,
+      "reference": 190,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-pro-team-gelato-jersey-women-white-xs/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812344,
+      "productId": 1812342,
+      "name": "Q36.5 Gregarius Pro QLAB Jersey Women",
+      "price": 114,
+      "reference": 190,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-pro-qlab-jersey-women/?attribute_pa_color=gazzetta-pink&attribute_pa_size=s",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812335,
+      "productId": 1812333,
+      "name": "Q36.5 Gregarius Pro Racing Stripe Long Sleeve Jersey",
+      "price": 126,
+      "reference": 210,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-pro-racing-stripe-long-sleeve-jersey/?attribute_pa_color=gravel-grey&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812332,
+      "productId": 1812332,
+      "name": "Q36.5 Gregarius Pro Nibali Racing Stripes White M",
+      "price": 114,
+      "reference": 190,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-pro-nibali-racing-stripes-white-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812330,
+      "productId": 1812330,
+      "name": "Q36.5 Gregarius Pro Pure Sicily Jersey M",
+      "price": 114,
+      "reference": 190,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-pro-pure-sicily-jersey-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812328,
+      "productId": 1812322,
+      "name": "Q36.5 Gregarius Hybrid Light Bib Tights Women",
+      "price": 180,
+      "reference": 300,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-hybrid-light-bib-tights-women/?attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812321,
+      "productId": 1812321,
+      "name": "Q36.5 Gregarius Pro Fresco Jersey Blue L",
+      "price": 103.2,
+      "reference": 172,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-pro-fresco-jersey-blue-l/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812323,
+      "productId": 1812319,
+      "name": "Q36.5 Gregarius Pro Evo Signature Jersey Women",
+      "price": 120,
+      "reference": 200,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-pro-evo-signature-jersey-women/?attribute_pa_color=black&attribute_pa_size=s",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812315,
+      "productId": 1812311,
+      "name": "Q36.5 Gregarius Pro Evo Racing Stripe Jersey Women",
+      "price": 120,
+      "reference": 200,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-pro-evo-racing-stripe-jersey-women/?attribute_pa_color=gravel-grey&attribute_pa_size=s",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812312,
+      "productId": 1812310,
+      "name": "Q36.5 Gregarius Hybrid Light Bib Tights",
+      "price": 180,
+      "reference": 300,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-hybrid-light-bib-tights/?attribute_pa_size=l",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812303,
+      "productId": 1812303,
+      "name": "Q36.5 Gregarius Hybrid Collar Fade Long Sleeve Jersey Women Nautica Blue S",
+      "price": 156,
+      "reference": 260,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-hybrid-collar-fade-long-sleeve-jersey-women-nautica-blue-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812304,
+      "productId": 1812302,
+      "name": "Q36.5 Gregarius Pro Evo Racing Stripe Jersey",
+      "price": 120,
+      "reference": 200,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-pro-evo-racing-stripe-jersey/?attribute_pa_color=black&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812299,
+      "productId": 1812297,
+      "name": "Q36.5 Gregarius Pro Evo Camo Jersey",
+      "price": 120,
+      "reference": 200,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-pro-evo-camo-jersey/?attribute_pa_color=black&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812293,
+      "productId": 1812293,
+      "name": "Q36.5 Gregarius Pro Cycling Jersey Grey XL",
+      "price": 103.2,
+      "reference": 172,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-pro-cycling-jersey-grey-xl/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812292,
+      "productId": 1812292,
+      "name": "Q36.5 Gregarius Pro Damask Jersey Black M",
+      "price": 114,
+      "reference": 190,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-pro-damask-jersey-black-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812295,
+      "productId": 1812291,
+      "name": "Q36.5 Gregarius Hybrid Collar Fade Long Sleeve Jersey",
+      "price": 156,
+      "reference": 260,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-hybrid-collar-fade-long-sleeve-jersey/?attribute_pa_color=black&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812286,
+      "productId": 1812286,
+      "name": "Q36.5 Gregarius Grid Skin Winter Bib Tights Women Black S",
+      "price": 204,
+      "reference": 340,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-grid-skin-winter-bib-tights-women-black-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812280,
+      "productId": 1812280,
+      "name": "Q36.5 Gregarius Hybrid Thermomap Long Sleeve Jersey Women Thermo Green S",
+      "price": 156,
+      "reference": 260,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-hybrid-thermomap-long-sleeve-jersey-women-thermo-green-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812279,
+      "productId": 1812279,
+      "name": "Q36.5 Gregarius Grid Skin Winter Bib Tights Black M",
+      "price": 204,
+      "reference": 340,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-grid-skin-winter-bib-tights-black-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812271,
+      "productId": 1812271,
+      "name": "Q36.5 Gregarius Hybrid Racing Car Vest Red L",
+      "price": 138,
+      "reference": 230,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-hybrid-racing-car-vest-red-l/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812272,
+      "productId": 1812269,
+      "name": "Q36.5 Gregarius Pro Bib Shorts Women",
+      "price": 150.6,
+      "reference": 251,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-pro-bib-shorts-women/?attribute_pa_color=australian-green&attribute_pa_size=s",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812265,
+      "productId": 1812265,
+      "name": "Q36.5 Gregarius Essential Half Shorts Black M",
+      "price": 111,
+      "reference": 185,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-essential-half-shorts-black-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812260,
+      "productId": 1812259,
+      "name": "Q36.5 Gregarius Essential Half Knickers Women",
+      "price": 150,
+      "reference": 250,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-essential-half-knickers-women/?attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812256,
+      "productId": 1812254,
+      "name": "Q36.5 Gregarius Hybrid Light Veloce Club Long Sleeve Jersey",
+      "price": 120,
+      "reference": 200,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-hybrid-light-veloce-club-long-sleeve-jersey/?attribute_pa_color=black&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812253,
+      "productId": 1812253,
+      "name": "Q36.5 Gregarius Dolomites Extreme Sleeveless Jersey Gravel Grey M",
+      "price": 114,
+      "reference": 190,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-dolomites-extreme-sleeveless-jersey-gravel-grey-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812249,
+      "productId": 1812249,
+      "name": "Q36.5 Gregarius Hybrid Thermomap Long Sleeve Jersey Thermo Green M",
+      "price": 156,
+      "reference": 260,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-hybrid-thermomap-long-sleeve-jersey-thermo-green-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812243,
+      "productId": 1812243,
+      "name": "Q36.5 Gregarius Hybrid Racing Car Long Sleeve Jersey Red L",
+      "price": 156,
+      "reference": 260,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-hybrid-racing-car-long-sleeve-jersey-red-l/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812244,
+      "productId": 1812242,
+      "name": "Q36.5 Gregarius Clima QLAB Jersey",
+      "price": 114,
+      "reference": 190,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-clima-qlab-jersey/?attribute_pa_color=blue&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812240,
+      "productId": 1812240,
+      "name": "Q36.5 Gregarius Damask Jersey Women Purple S",
+      "price": 114,
+      "reference": 190,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-damask-jersey-women-purple-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812235,
+      "productId": 1812231,
+      "name": "Q36.5 Gregarius Hybrid Light Collar Fade Long Sleeve Jersey Women",
+      "price": 120,
+      "reference": 200,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-hybrid-light-collar-fade-long-sleeve-jersey-women/?attribute_pa_color=nautica-blue&attribute_pa_size=s",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812228,
+      "productId": 1812228,
+      "name": "Q36.5 Gregarius Hybrid Light Retrofuture Long Sleeve Jersey Black M",
+      "price": 120,
+      "reference": 200,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-hybrid-light-retrofuture-long-sleeve-jersey-black-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812227,
+      "productId": 1812227,
+      "name": "Q36.5 Gregarius Clima Dolomites Extreme Jersey White M",
+      "price": 114,
+      "reference": 190,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-clima-dolomites-extreme-jersey-white-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812223,
+      "productId": 1812223,
+      "name": "Q36.5 G1 Nemo Jersey Women S",
+      "price": 103.2,
+      "reference": 172,
+      "url": "https://bikecloset.com/product/q36-5-g1-nemo-jersey-women-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812226,
+      "productId": 1812219,
+      "name": "Q36.5 Gregarius Hybrid Light Collar Fade Long Sleeve Jersey",
+      "price": 120,
+      "reference": 200,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-hybrid-light-collar-fade-long-sleeve-jersey/?attribute_pa_color=white&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812221,
+      "productId": 1812218,
+      "name": "Q36.5 Gregarius Hybrid Dolomites Long Sleeve Jersey Women",
+      "price": 156,
+      "reference": 260,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-hybrid-dolomites-long-sleeve-jersey-women/?attribute_pa_color=rust-red&attribute_pa_size=s",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812215,
+      "productId": 1812215,
+      "name": "Q36.5 G1 Flower Leaves Autumn Jersey Women S",
+      "price": 103.2,
+      "reference": 172,
+      "url": "https://bikecloset.com/product/q36-5-g1-flower-leaves-autumn-jersey-women-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812214,
+      "productId": 1812214,
+      "name": "Q36.5 Gregarius Hybrid Dolomites Long Sleeve Jersey Rust Red M",
+      "price": 156,
+      "reference": 260,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-hybrid-dolomites-long-sleeve-jersey-rust-red-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812208,
+      "productId": 1812208,
+      "name": "Q36.5 Gregarius Hybrid Alpi Camo Long Sleeve Jersey Black M",
+      "price": 156,
+      "reference": 260,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-hybrid-alpi-camo-long-sleeve-jersey-black-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812210,
+      "productId": 1812207,
+      "name": "Q36.5 Dottore Termico Jacket",
+      "price": 360,
+      "reference": 600,
+      "url": "https://bikecloset.com/product/q36-5-dottore-termico-jacket/?attribute_pa_color=black&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812202,
+      "productId": 1812200,
+      "name": "Q36.5 Gregarius Hybrid Alpi Camo Vest",
+      "price": 138,
+      "reference": 230,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-hybrid-alpi-camo-vest/?attribute_pa_color=black&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812192,
+      "productId": 1812190,
+      "name": "Q36.5 Gregarius Essential Half Shorts Women",
+      "price": 103.2,
+      "reference": 172,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-essential-half-shorts-women/?attribute_pa_color=black&attribute_pa_size=l",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812189,
+      "productId": 1812189,
+      "name": "Q36.5 G1 Signature Jersey Women Acquamarina Blue S",
+      "price": 103.2,
+      "reference": 172,
+      "url": "https://bikecloset.com/product/q36-5-g1-signature-jersey-women-acquamarina-blue-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812185,
+      "productId": 1812185,
+      "name": "Q36.5 G1 Flower Leaves Spring Jersey Women S",
+      "price": 103.2,
+      "reference": 172,
+      "url": "https://bikecloset.com/product/q36-5-g1-flower-leaves-spring-jersey-women-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812182,
+      "productId": 1812182,
+      "name": "Q36.5 Dottore Thermobolik Winter Skinsuit Black M",
+      "price": 684,
+      "reference": 1140,
+      "url": "https://bikecloset.com/product/q36-5-dottore-thermobolik-winter-skinsuit-black-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812178,
+      "productId": 1812175,
+      "name": "Q36.5 Dottore Pro UV Arm Protector",
+      "price": 35.4,
+      "reference": 59,
+      "url": "https://bikecloset.com/product/q36-5-dottore-pro-uv-arm-protector/?attribute_pa_color=langhe-red&attribute_pa_size=m-l",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812174,
+      "productId": 1812174,
+      "name": "Q36.5 Gregarius Grid Skin Bib Shorts Women Black XS",
+      "price": 192,
+      "reference": 320,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-grid-skin-bib-shorts-women-black-xs/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812171,
+      "productId": 1812171,
+      "name": "Q36.5 Gregarius Essential Bib Shorts Black M",
+      "price": 114,
+      "reference": 190,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-essential-bib-shorts-black-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812170,
+      "productId": 1812170,
+      "name": "Q36.5 Gregarius Essential Bib Knickers Black M",
+      "price": 168,
+      "reference": 280,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-essential-bib-knickers-black-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812166,
+      "productId": 1812164,
+      "name": "Q36.5 Gregarius Clima Weathermap Jersey",
+      "price": 114,
+      "reference": 190,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-clima-weathermap-jersey/?attribute_pa_color=black-ice-2&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812162,
+      "productId": 1812162,
+      "name": "Q36.5 Gregarius Clima Vitruvian Jersey Anthracite Grey M",
+      "price": 114,
+      "reference": 190,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-clima-vitruvian-jersey-anthracite-grey-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812159,
+      "productId": 1812155,
+      "name": "Q36.5 Dottore Pro Sleeveless Jersey Women",
+      "price": 120,
+      "reference": 200,
+      "url": "https://bikecloset.com/product/q36-5-dottore-pro-sleeveless-jersey-women/?attribute_pa_color=storm-grey&attribute_pa_size=s",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812156,
+      "productId": 1812153,
+      "name": "Q36.5 G1 Tiger Jersey Women",
+      "price": 103.2,
+      "reference": 172,
+      "url": "https://bikecloset.com/product/q36-5-g1-tiger-jersey-women/?attribute_pa_color=orange&attribute_pa_size=s",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812151,
+      "productId": 1812151,
+      "name": "Q36.5 Dottore Pro Sleeveless Jersey Women White S",
+      "price": 120,
+      "reference": 200,
+      "url": "https://bikecloset.com/product/q36-5-dottore-pro-sleeveless-jersey-women-white-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812150,
+      "productId": 1812150,
+      "name": "Q36.5 G1 Giorgina Jersey Women S",
+      "price": 103.2,
+      "reference": 172,
+      "url": "https://bikecloset.com/product/q36-5-g1-giorgina-jersey-women-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812145,
+      "productId": 1812145,
+      "name": "Q36.5 Gregarius Clima Casper Stornes Jersey Lava Blue M",
+      "price": 114,
+      "reference": 190,
+      "url": "https://bikecloset.com/product/q36-5-gregarius-clima-casper-stornes-jersey-lava-blue-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812146,
+      "productId": 1812143,
+      "name": "Q36.5 Dottore Woolf Long Sleeve Jersey",
+      "price": 180,
+      "reference": 300,
+      "url": "https://bikecloset.com/product/q36-5-dottore-woolf-long-sleeve-jersey/?attribute_pa_color=australian-green&attribute_pa_size=s",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812134,
+      "productId": 1812134,
+      "name": "Q36.5 Dottore Pro Research Scientist Jersey Storm Grey M",
+      "price": 162,
+      "reference": 270,
+      "url": "https://bikecloset.com/product/q36-5-dottore-pro-research-scientist-jersey-storm-grey-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812135,
+      "productId": 1812132,
+      "name": "Q36.5 Dottore Pro Long Sleeve Jersey Women",
+      "price": 142.8,
+      "reference": 238,
+      "url": "https://bikecloset.com/product/q36-5-dottore-pro-long-sleeve-jersey-women/?attribute_pa_color=cobalto-blue&attribute_pa_size=s",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812120,
+      "productId": 1812120,
+      "name": "Q36.5 G1 Good Vibes 2.0 Jersey Women S",
+      "price": 103.2,
+      "reference": 172,
+      "url": "https://bikecloset.com/product/q36-5-g1-good-vibes-2-0-jersey-women-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812111,
+      "productId": 1812111,
+      "name": "Q36.5 Dottore T-shirt L",
+      "price": 39,
+      "reference": 65,
+      "url": "https://bikecloset.com/product/q36-5-dottore-t-shirt-l/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812110,
+      "productId": 1812110,
+      "name": "Q36.5 G1 Ciclistino Jersey Women S",
+      "price": 103.2,
+      "reference": 172,
+      "url": "https://bikecloset.com/product/q36-5-g1-ciclistino-jersey-women-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812112,
+      "productId": 1812109,
+      "name": "Q36.5 Dottore Pro Jersey Women",
+      "price": 150,
+      "reference": 250,
+      "url": "https://bikecloset.com/product/q36-5-dottore-pro-jersey-women/?attribute_pa_size=s",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812104,
+      "productId": 1812098,
+      "name": "Q36.5 Dottore Termico Bib Tights",
+      "price": 264,
+      "reference": 440,
+      "url": "https://bikecloset.com/product/q36-5-dottore-termico-bib-tights/?attribute_pa_color=check-grey&attribute_pa_size=l",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812100,
+      "productId": 1812097,
+      "name": "Q36.5 Dottore Pro Summer Cap",
+      "price": 36,
+      "reference": 60,
+      "url": "https://bikecloset.com/product/q36-5-dottore-pro-summer-cap/?attribute_pa_color=acquamarina-blue&attribute_pa_size=onesize",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812075,
+      "productId": 1812071,
+      "name": "Q36.5 Dottore Pro Jersey",
+      "price": 144,
+      "reference": 240,
+      "url": "https://bikecloset.com/product/q36-5-dottore-pro-jersey/?attribute_pa_color=brown&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812061,
+      "productId": 1812058,
+      "name": "Q36.5 Dottore Pro Summer Gloves",
+      "price": 40.8,
+      "reference": 68,
+      "url": "https://bikecloset.com/product/q36-5-dottore-pro-summer-gloves/?attribute_pa_color=acquamarina-blue&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812051,
+      "productId": 1812051,
+      "name": "Q36.5 Dottore Pro Research Scientist Long Sleeve Jersey Black L",
+      "price": 174,
+      "reference": 290,
+      "url": "https://bikecloset.com/product/q36-5-dottore-pro-research-scientist-long-sleeve-jersey-black-l/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812045,
+      "productId": 1812044,
+      "name": "Q36.5 Dottore Pro Road Skinsuit",
+      "price": 354,
+      "reference": 590,
+      "url": "https://bikecloset.com/product/q36-5-dottore-pro-road-skinsuit/?attribute_pa_color=black&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812041,
+      "productId": 1812040,
+      "name": "Q36.5 Dottore Pro Long Fingers Gloves",
+      "price": 54,
+      "reference": 90,
+      "url": "https://bikecloset.com/product/q36-5-dottore-pro-long-fingers-gloves/?attribute_pa_color=black&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812034,
+      "productId": 1812033,
+      "name": "Q36.5 Dottore Pro Long Sleeve Jersey",
+      "price": 162,
+      "reference": 270,
+      "url": "https://bikecloset.com/product/q36-5-dottore-pro-long-sleeve-jersey/?attribute_pa_color=navy-blue-2&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812031,
+      "productId": 1812031,
+      "name": "Q36.5 Dottore Pro Bib Shorts Drab Green M",
+      "price": 222,
+      "reference": 370,
+      "url": "https://bikecloset.com/product/q36-5-dottore-pro-bib-shorts-drab-green-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812027,
+      "productId": 1812027,
+      "name": "Q36.5 Dottore Liner Big Logo Long Fingers Gloves Storm Grey L",
+      "price": 51,
+      "reference": 85,
+      "url": "https://bikecloset.com/product/q36-5-dottore-liner-big-logo-long-fingers-gloves-storm-grey-l/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812021,
+      "productId": 1812020,
+      "name": "Q36.5 Dottore Hybrid Jacket Women",
+      "price": 204,
+      "reference": 340,
+      "url": "https://bikecloset.com/product/q36-5-dottore-hybrid-jacket-women/?attribute_pa_color=check-poppy-orange&attribute_pa_size=s",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812018,
+      "productId": 1812017,
+      "name": "Q36.5 Dottore Hybrid Que Long Sleeve Jersey",
+      "price": 204,
+      "reference": 340,
+      "url": "https://bikecloset.com/product/q36-5-dottore-hybrid-que-long-sleeve-jersey/?attribute_pa_size=l",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812015,
+      "productId": 1812015,
+      "name": "Q36.5 Dottore Hybrid Bib Shorts Navy Blue M",
+      "price": 180,
+      "reference": 300,
+      "url": "https://bikecloset.com/product/q36-5-dottore-hybrid-bib-shorts-navy-blue-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812013,
+      "productId": 1812013,
+      "name": "Q36.5 Dottore Pro Bib Shorts Women Signature Tarmac S",
+      "price": 222,
+      "reference": 370,
+      "url": "https://bikecloset.com/product/q36-5-dottore-pro-bib-shorts-women-signature-tarmac-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812012,
+      "productId": 1812009,
+      "name": "Q36.5 Dottore Pro Bib Shorts Women",
+      "price": 180,
+      "reference": 300,
+      "url": "https://bikecloset.com/product/q36-5-dottore-pro-bib-shorts-women/?attribute_pa_color=black&attribute_pa_size=xs",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812008,
+      "productId": 1812005,
+      "name": "Q36.5 Dottore Hybrid Bib Tights",
+      "price": 240,
+      "reference": 400,
+      "url": "https://bikecloset.com/product/q36-5-dottore-hybrid-bib-tights/?attribute_pa_size=l",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812006,
+      "productId": 1812003,
+      "name": "Q36.5 Dottore Clima Summer Gloves",
+      "price": 54,
+      "reference": 90,
+      "url": "https://bikecloset.com/product/q36-5-dottore-clima-summer-gloves/?attribute_pa_color=olive-green&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1812000,
+      "productId": 1811998,
+      "name": "Q36.5 Dottore L1 Bib Shorts",
+      "price": 158.4,
+      "reference": 264,
+      "url": "https://bikecloset.com/product/q36-5-dottore-l1-bib-shorts/?attribute_pa_color=black&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811997,
+      "productId": 1811997,
+      "name": "Q36.5 Dottore Dolomites Extreme Aero Gloves Black M",
+      "price": 54,
+      "reference": 90,
+      "url": "https://bikecloset.com/product/q36-5-dottore-dolomites-extreme-aero-gloves-black-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811991,
+      "productId": 1811991,
+      "name": "Q36.5 Dottore Hybrid Evo Jacket Women Black S",
+      "price": 204,
+      "reference": 340,
+      "url": "https://bikecloset.com/product/q36-5-dottore-hybrid-evo-jacket-women-black-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811992,
+      "productId": 1811989,
+      "name": "Q36.5 Dottore Hybrid Vest",
+      "price": 156,
+      "reference": 260,
+      "url": "https://bikecloset.com/product/q36-5-dottore-hybrid-vest/?attribute_pa_size=l",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811979,
+      "productId": 1811977,
+      "name": "Q36.5 Dottore Clima Jersey Women",
+      "price": 162,
+      "reference": 270,
+      "url": "https://bikecloset.com/product/q36-5-dottore-clima-jersey-women/?attribute_pa_color=black&attribute_pa_size=s",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811970,
+      "productId": 1811966,
+      "name": "Q36.5 Dottore Clima Jersey",
+      "price": 162,
+      "reference": 270,
+      "url": "https://bikecloset.com/product/q36-5-dottore-clima-jersey/?attribute_pa_color=black&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811967,
+      "productId": 1811965,
+      "name": "Q36.5 Dottore Grid Skin Jersey Women",
+      "price": 180,
+      "reference": 300,
+      "url": "https://bikecloset.com/product/q36-5-dottore-grid-skin-jersey-women/?attribute_pa_color=black&attribute_pa_size=xs",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811963,
+      "productId": 1811959,
+      "name": "Q36.5 Dottore Hybrid Bib Tights Women",
+      "price": 216,
+      "reference": 360,
+      "url": "https://bikecloset.com/product/q36-5-dottore-hybrid-bib-tights-women/?attribute_pa_size=unconfirmed",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811955,
+      "productId": 1811955,
+      "name": "Q36.5 Dottore Clima Jersey Women Black S",
+      "price": 192,
+      "reference": 320,
+      "url": "https://bikecloset.com/product/q36-5-dottore-clima-jersey-women-black-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811941,
+      "productId": 1811941,
+      "name": "Q36.5 Dottore Clima Jersey Women White S",
+      "price": 192,
+      "reference": 320,
+      "url": "https://bikecloset.com/product/q36-5-dottore-clima-jersey-women-white-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811943,
+      "productId": 1811939,
+      "name": "Q36.5 Dottore Clima Bib Shorts Women",
+      "price": 234,
+      "reference": 390,
+      "url": "https://bikecloset.com/product/q36-5-dottore-clima-bib-shorts-women/?attribute_pa_color=black&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811933,
+      "productId": 1811933,
+      "name": "Q36.5 Dottore Clima Gloves Sky Blue M",
+      "price": 54,
+      "reference": 90,
+      "url": "https://bikecloset.com/product/q36-5-dottore-clima-gloves-sky-blue-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811932,
+      "productId": 1811932,
+      "name": "Q36.5 Dottore Aero 19 Socks Check Grey 40-43",
+      "price": 42,
+      "reference": 70,
+      "url": "https://bikecloset.com/product/q36-5-dottore-aero-19-socks-check-grey-40-43/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811930,
+      "productId": 1811930,
+      "name": "Q36.5 Dottore Clima Bib Shorts Nautica Blue M",
+      "price": 240,
+      "reference": 400,
+      "url": "https://bikecloset.com/product/q36-5-dottore-clima-bib-shorts-nautica-blue-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811927,
+      "productId": 1811927,
+      "name": "Q36.5 Clima 17 Socks Chambray Blue 40-43",
+      "price": 16.8,
+      "reference": 28,
+      "url": "https://bikecloset.com/product/q36-5-clima-17-socks-chambray-blue-40-43/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811925,
+      "productId": 1811925,
+      "name": "Q36.5 Clima Socks Black 40-43",
+      "price": 16.8,
+      "reference": 28,
+      "url": "https://bikecloset.com/product/q36-5-clima-socks-black-40-43/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811923,
+      "productId": 1811923,
+      "name": "Q36.5 Base Layer Bullet Proof Long Sleeve Ice Grey M",
+      "price": 114,
+      "reference": 190,
+      "url": "https://bikecloset.com/product/q36-5-base-layer-bullet-proof-long-sleeve-ice-grey-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811922,
+      "productId": 1811922,
+      "name": "Q36.5 Base Layer Bullet Proof Sleeveless Ice Grey M",
+      "price": 96,
+      "reference": 160,
+      "url": "https://bikecloset.com/product/q36-5-base-layer-bullet-proof-sleeveless-ice-grey-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811919,
+      "productId": 1811915,
+      "name": "Q36.5 Bat Winter Jacket",
+      "price": 285,
+      "reference": 475,
+      "url": "https://bikecloset.com/product/q36-5-bat-winter-jacket/?attribute_pa_color=black&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811918,
+      "productId": 1811914,
+      "name": "Q36.5 Bat Shell Long Sleeve Jersey",
+      "price": 240,
+      "reference": 400,
+      "url": "https://bikecloset.com/product/q36-5-bat-shell-long-sleeve-jersey/?attribute_pa_color=black&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811911,
+      "productId": 1811911,
+      "name": "Q36.5 Base Layer Aero Subzero Short Sleeve Ice Grey S-M",
+      "price": 78,
+      "reference": 130,
+      "url": "https://bikecloset.com/product/q36-5-base-layer-aero-subzero-short-sleeve-ice-grey-s-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811910,
+      "productId": 1811910,
+      "name": "Q36.5 Base Layer Aero Subzero Sleeveless Ice Grey S-M",
+      "price": 60,
+      "reference": 100,
+      "url": "https://bikecloset.com/product/q36-5-base-layer-aero-subzero-sleeveless-ice-grey-s-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811909,
+      "productId": 1811909,
+      "name": "Q36.5 Base Layer 5 Plus Long Sleeve Hoodie Olive Green S-M",
+      "price": 114,
+      "reference": 190,
+      "url": "https://bikecloset.com/product/q36-5-base-layer-5-plus-long-sleeve-hoodie-olive-green-s-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811904,
+      "productId": 1811903,
+      "name": "Q36.5 Base Layer 4 Plus Long Sleeve",
+      "price": 96,
+      "reference": 160,
+      "url": "https://bikecloset.com/product/q36-5-base-layer-4-plus-long-sleeve/?attribute_pa_color=drab-green&attribute_pa_size=s-m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811894,
+      "productId": 1811892,
+      "name": "Q36.5 Base Layer 2 Short Sleeve",
+      "price": 66,
+      "reference": 110,
+      "url": "https://bikecloset.com/product/q36-5-base-layer-2-short-sleeve/?attribute_pa_color=poppy-orange&attribute_pa_size=s-m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811886,
+      "productId": 1811885,
+      "name": "Q36.5 Base Layer 1 Sleeveless",
+      "price": 48,
+      "reference": 80,
+      "url": "https://bikecloset.com/product/q36-5-base-layer-1-sleeveless/?attribute_pa_color=drab-green&attribute_pa_size=s-m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811882,
+      "productId": 1811882,
+      "name": "Q36.5 Base Layer 0 Mesh White S-M",
+      "price": 48,
+      "reference": 80,
+      "url": "https://bikecloset.com/product/q36-5-base-layer-0-mesh-white-s-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811878,
+      "productId": 1811877,
+      "name": "Q36.5 Balaclava",
+      "price": 42,
+      "reference": 70,
+      "url": "https://bikecloset.com/product/q36-5-balaclava/?attribute_pa_color=navy-blue-2&attribute_pa_size=onesize",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811872,
+      "productId": 1811871,
+      "name": "Q36.5 Air Vest",
+      "price": 90,
+      "reference": 150,
+      "url": "https://bikecloset.com/product/q36-5-air-vest/?attribute_pa_color=australian-green&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811865,
+      "productId": 1811864,
+      "name": "Q36.5 Air Jacket",
+      "price": 117,
+      "reference": 195,
+      "url": "https://bikecloset.com/product/q36-5-air-jacket/?attribute_pa_color=australian-green&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811861,
+      "productId": 1811861,
+      "name": "Q36.5 Adventure Winter Overtights Black M",
+      "price": 204,
+      "reference": 340,
+      "url": "https://bikecloset.com/product/q36-5-adventure-winter-overtights-black-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811857,
+      "productId": 1811856,
+      "name": "Q36.5 Adventure Winter Jacket Women",
+      "price": 237,
+      "reference": 395,
+      "url": "https://bikecloset.com/product/q36-5-adventure-winter-jacket-women/?attribute_pa_color=australian-green&attribute_pa_size=s",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811851,
+      "productId": 1811850,
+      "name": "Q36.5 Adventure Winter Jacket",
+      "price": 237,
+      "reference": 395,
+      "url": "https://bikecloset.com/product/q36-5-adventure-winter-jacket/?attribute_pa_color=australian-green&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811847,
+      "productId": 1811847,
+      "name": "Q36.5 Adventure Winter Bib Tights Women Black S",
+      "price": 180,
+      "reference": 300,
+      "url": "https://bikecloset.com/product/q36-5-adventure-winter-bib-tights-women-black-s/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811838,
+      "productId": 1811837,
+      "name": "Q36.5 Adventure Vest Women",
+      "price": 138,
+      "reference": 230,
+      "url": "https://bikecloset.com/product/q36-5-adventure-vest-women/?attribute_pa_color=australian-green&attribute_pa_size=s",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811831,
+      "productId": 1811830,
+      "name": "Q36.5 Adventure Vest",
+      "price": 138,
+      "reference": 230,
+      "url": "https://bikecloset.com/product/q36-5-adventure-vest/?attribute_pa_color=australian-green&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811827,
+      "productId": 1811827,
+      "name": "Q36.5 Adventure Tech T-shirt Dolomites Extreme White M",
+      "price": 84,
+      "reference": 140,
+      "url": "https://bikecloset.com/product/q36-5-adventure-tech-t-shirt-dolomites-extreme-white-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811824,
+      "productId": 1811824,
+      "name": "Q36.5 Adventure Tech T-shirt Forest Green M",
+      "price": 84,
+      "reference": 140,
+      "url": "https://bikecloset.com/product/q36-5-adventure-tech-t-shirt-forest-green-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811820,
+      "productId": 1811819,
+      "name": "Q36.5 Adventure Tech Merino T-shirt",
+      "price": 84,
+      "reference": 140,
+      "url": "https://bikecloset.com/product/q36-5-adventure-tech-merino-t-shirt/?attribute_pa_color=chocolate&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811816,
+      "productId": 1811814,
+      "name": "Q36.5 Adventure Tech Merino Jersey",
+      "price": 120,
+      "reference": 200,
+      "url": "https://bikecloset.com/product/q36-5-adventure-tech-merino-jersey/?attribute_pa_color=drab-green&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811810,
+      "productId": 1811809,
+      "name": "Q36.5 Adventure Summer Long Fingers Gloves",
+      "price": 57,
+      "reference": 95,
+      "url": "https://bikecloset.com/product/q36-5-adventure-summer-long-fingers-gloves/?attribute_pa_color=grey&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811806,
+      "productId": 1811806,
+      "name": "Q36.5 Adventure Riding Backpack Orange One Size",
+      "price": 84,
+      "reference": 140,
+      "url": "https://bikecloset.com/product/q36-5-adventure-riding-backpack-orange-one-size/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811803,
+      "productId": 1811803,
+      "name": "Q36.5 Adventure Racing Hydration Skinsuit Tarmac M",
+      "price": 396,
+      "reference": 660,
+      "url": "https://bikecloset.com/product/q36-5-adventure-racing-hydration-skinsuit-tarmac-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811801,
+      "productId": 1811800,
+      "name": "Q36.5 Adventure Racing Hydration Jersey Women",
+      "price": 150,
+      "reference": 250,
+      "url": "https://bikecloset.com/product/q36-5-adventure-racing-hydration-jersey-women/?attribute_pa_color=chocolate&attribute_pa_size=s",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811798,
+      "productId": 1811797,
+      "name": "Q36.5 Adventure Racing Hydration Jersey",
+      "price": 150,
+      "reference": 250,
+      "url": "https://bikecloset.com/product/q36-5-adventure-racing-hydration-jersey/?attribute_pa_color=chocolate&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811795,
+      "productId": 1811794,
+      "name": "Q36.5 Adventure Jersey",
+      "price": 120,
+      "reference": 200,
+      "url": "https://bikecloset.com/product/q36-5-adventure-jersey/?attribute_pa_color=forest-green&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811793,
+      "productId": 1811790,
+      "name": "Q36.5 Adventure Insulation Socks",
+      "price": 16.2,
+      "reference": 27,
+      "url": "https://bikecloset.com/product/q36-5-adventure-insulation-socks/?attribute_pa_color=white&attribute_pa_size=40-43",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811789,
+      "productId": 1811789,
+      "name": "Q36.5 Adventure Clima Shirt Black M",
+      "price": 180,
+      "reference": 300,
+      "url": "https://bikecloset.com/product/q36-5-adventure-clima-shirt-black-m/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811786,
+      "productId": 1811785,
+      "name": "Q36.5 Adventure Clima Crop Top Women",
+      "price": 120,
+      "reference": 200,
+      "url": "https://bikecloset.com/product/q36-5-adventure-clima-crop-top-women/?attribute_pa_color=black&attribute_pa_size=s",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811782,
+      "productId": 1811781,
+      "name": "Q36.5 Adventure Cargo Bib Shorts Women",
+      "price": 192,
+      "reference": 320,
+      "url": "https://bikecloset.com/product/q36-5-adventure-cargo-bib-shorts-women/?attribute_pa_color=black&attribute_pa_size=s",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811777,
+      "productId": 1811775,
+      "name": "Q36.5 Adventure Cargo Bib Shorts",
+      "price": 192,
+      "reference": 320,
+      "url": "https://bikecloset.com/product/q36-5-adventure-cargo-bib-shorts/?attribute_pa_color=drab-green&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811767,
+      "productId": 1811766,
+      "name": "Q36.5 Adventure Baggy Shorts",
+      "price": 132,
+      "reference": 220,
+      "url": "https://bikecloset.com/product/q36-5-adventure-baggy-shorts/?attribute_pa_color=black&attribute_pa_size=m",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811761,
+      "productId": 1811761,
+      "name": "Q36.5 Neck Warmer Seamless Navy Blue One Size",
+      "price": 33,
+      "reference": 55,
+      "url": "https://bikecloset.com/product/q36-5-neck-warmer-seamless-navy-blue-one-size/",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1811756,
+      "productId": 1811755,
+      "name": "Q36.5 Dottore Grid Skin Jersey",
+      "price": 174,
+      "reference": 290,
+      "url": "https://bikecloset.com/product/q36-5-dottore-grid-skin-jersey/?attribute_pa_color=australian-green&attribute_pa_size=s",
+      "detectedAt": "2026-12-03T10:18:47.580Z",
       "status": "awaiting-research"
     }
   ],
