@@ -1,25 +1,38 @@
-# Bike Closet Remixed recovery guide — October 2, 2026
+# Bike Closet Remixed recovery guide
 
-Michael explicitly requested publication of this source guide on October 5, 2026. The guide itself does not authorize a future restoration, DNS change or new refresh schedule.
+## Current recovery status — December 4, 2026
 
-## Source and data
+The public repository `Iu1yota7h/bike-closet-remixed` contains the application, locked dependencies, authoritative catalog/research/status/CSV inputs, refresh/validation workflows and compact data/research history. No extra content repository or original computer is needed for the current approved site. Generated browsing files rebuild from those inputs.
 
-Source repository: `Iu1yota7h/bike-closet-remixed`. Keep credentials and private provider configuration outside this public repository. The isolated rebuild used main revision `0324afea54b52ba222c5bfdf2e4d26d6299dd404`, confirmed as the Cloudflare production revision during the October 2 review. Git contains code, catalog/research/status inputs and compact dated data history; generated browse data and sitemap can rebuild. No extra content repository is needed.
+GitHub main `dda9ee88551d90b7ceffbe3443c8fc14ede16486` matches successful Cloudflare Pages production deployment `104310d5-8d17-453a-b5bb-2e7c40a00d59`, triggered by a GitHub push on December 4. The included inventory check is `2026-12-04T17:03:15.696Z` (9:03 AM Pacific); it is a dated snapshot, not guaranteed current stock.
 
-The checked catalog snapshot was collected October2,2026 at6:52AM Pacific:481products and1,980in-stock options. It is a historical snapshot, not a promise of stock availability at restore time. Restore and verify it before resuming refreshes.
+A fresh GitHub clone installed with `npm ci` and rebuilt successfully on Node 22.23.3. The following passed: React peer consistency and its two tests; `npm run check:catalog`; discovery checks; TypeScript; `npm run build`; and output quality checks. The rebuild reproduced 787 products / 2,852 in-stock options and the one-URL sitemap without collecting new inventory or performing research.
 
-## Local rebuild
+Ten live files were compared: source catalog, research, status, CSV, generated browse catalog/reviews, sitemap, llms.txt, reading CSS and favicon. Seven matched SHA-256 exactly; CSV, CSS and SVG differed only in Windows CRLF versus deployed Linux LF line endings. Generated browse data matched exactly. Quality checks confirmed review parity, stock parity, payload budgets, static output, heading/fallback/metadata and cache paths. This is source/data and clean-build verification, not a provider restoration drill.
 
-1. Clone the chosen approved revision into a new directory. Use Node22.23.3, matching the production Node22 family. `npm ci` installs the locked dependencies.
-2. Run `npm run check:catalog`, `node scripts/test-discovery.mjs` and `npx --no-install tsc --noEmit`.
-3. Set the safe public configuration `SITE_URL=https://bcremixed.ispithotfire.com` and the approved public analytics token from current configuration. Run `npm run build`.
-4. Output directory is `dist/client`. Run `node scripts/test-quality.mjs`; inspect catalog/review parity, the preferred homepage URL and one-URL sitemap, main heading, browse fallback, metadata, cache paths and payload budgets.
-5. The October2 rebuild passed on Node22. Its earlier Windows Node24 attempt generated files then exited with a native handle-closing assertion; that result is a failure, not a successful build. Do not accept output from a nonzero exit or silently switch the production runtime.
+## Clean-machine rebuild
+
+1. Clone the selected approved revision into a new directory. This audit's updated guide is on `codex/recovery-verification-20261204` until separately incorporated into main.
+2. Use Node 22 (verified here with 22.23.3) and `npm ci`. GitHub validation and Cloudflare production use the Node 22 family.
+3. Run `node scripts/check-react-peers.mjs`, `node --test scripts/check-react-peers.test.mjs`, `npm run check:catalog`, `node scripts/test-discovery.mjs` and `npx --no-install tsc --noEmit`.
+4. Set `SITE_URL=https://bcremixed.ispithotfire.com`. For analytics parity, recover the existing public `NEXT_PUBLIC_CF_WEB_ANALYTICS_TOKEN` from the Cloudflare production build setting; keep that token out of source Git as required by README. The audit omitted this optional token, so it did not verify analytics.
+5. Run `npm run build`, then `node scripts/test-quality.mjs`. Publishable output is only `dist/client`; never publish `dist/server`, environment files or the repository root.
+6. Review the restored local browse/filter flow and dates before any separately approved restoration. Accept only a zero-exit build. The historical Windows Node 24 native handle-closing failure was not reused as a pass.
+
+The normal prebuild runs `scripts/prepare-public.mjs`, deriving ignored browsing data, llms.txt, robots.txt and sitemap from tracked inputs. No retailer images or copied descriptions/review articles are required or allowed.
 
 ## Hosting and refresh recovery
 
-Cloudflare Pages production branch: main; build command: `npm run build`; output: `dist/client`. Reconcile the approved production revision and current provider integration before restoring domains/build variables. Domain/DNS/analytics configuration belongs in a separate safe provider recovery record. The static site has no required live contact or AI service backend in this checked configuration.
+Cloudflare Pages project `bike-closet-remixed` is connected to this GitHub repository, production branch `main`, root `/`, build `npm run build`, output `dist/client`, with automatic production deployments and all branch previews enabled. Current domains: `bike-closet-remixed.pages.dev` and `bcremixed.ispithotfire.com`. Non-secret build settings are `NODE_VERSION=22`, the public `SITE_URL` above and the existing production analytics token setting.
 
-The existing daily catalog refresh is defined by `.github/workflows/refresh.yml`, using America/Los_Angeles at00:17. Preserve that existing authorization; do not add a second job. Validate the restored snapshot and workflow permissions before resuming it. A daily refresh success is not proof of site uptime, stock accuracy or complete independent recovery.
+There is no required live application backend, database, contact service or AI service. Hosting account access, domain/DNS, GitHub app connection and analytics configuration remain separate recovery dependencies. Their restoration was not exercised or changed. The earlier October 2 restore remains historical evidence; the December 4 fresh rebuild above supersedes its source/snapshot references.
 
-A successful local rebuild does not prove provider restoration. Reconcile hosting configuration before any separately authorized restore. The October 5 publication request supersedes the earlier instruction to wait for a code batch. Future restoration or hosting changes still require their own authorization.
+The existing daily refresh is `.github/workflows/refresh.yml`, at 00:17 America/Los_Angeles following PST/PDT. Preserve that schedule, its public read-only feed pacing, bounded retry budget and all completeness/shrink/identity/freshness guards. Do not add another schedule, paid research or a key. A retailer outage can prevent a new snapshot; the last successful GitHub snapshot remains the recovery input. Short-lived Actions artifacts supplement failed refresh recovery but are not the only durable copy of the current successful catalog.
+
+Validate restored data and permissions before resuming a separately authorized provider restore. Do not infer current stock from a historical backup or overwrite newer catalog data with this audit branch. A new restore must first reconcile fresh main and deployed revisions.
+
+## Preservation and release boundaries
+
+Keep credentials, private preferences/bike records, copied retailer pages/images and review articles outside this public repository. Recovery documentation is synchronized on a non-production branch with `[CF-Pages-Skip]`, which suppresses a provider deployment without changing settings: https://developers.cloudflare.com/pages/configuration/git-integration/github-integration/#skipping-a-build-via-a-commit-message.
+
+No source/runtime behavior, live data, refresh schedule, DNS, analytics setting or deployment integration changed in this audit. Future merges, releases and provider restoration retain their approval boundaries.
