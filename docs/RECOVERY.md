@@ -4,7 +4,7 @@
 
 The public repository `Iu1yota7h/bike-closet-remixed` contains the application, locked dependencies, authoritative catalog/research/status/CSV inputs, refresh/validation workflows and compact data/research history. No extra content repository or original computer is needed for the current approved site. Generated browsing files rebuild from those inputs.
 
-GitHub main `dda9ee88551d90b7ceffbe3443c8fc14ede16486` matches successful Cloudflare Pages production deployment `104310d5-8d17-453a-b5bb-2e7c40a00d59`, triggered by a GitHub push on December 4. The included inventory check is `2026-12-04T17:03:15.696Z` (9:03 AM Pacific); it is a dated snapshot, not guaranteed current stock.
+Approved website/data revision `dda9ee88551d90b7ceffbe3443c8fc14ede16486` matches successful Cloudflare Pages production deployment `104310d5-8d17-453a-b5bb-2e7c40a00d59`, triggered by a GitHub push on December 4. The included inventory check is `2026-12-04T17:03:15.696Z` (9:03 AM Pacific); it is a dated snapshot, not guaranteed current stock.
 
 A fresh GitHub clone installed with `npm ci` and rebuilt successfully on Node 22.23.3. The following passed: React peer consistency and its two tests; `npm run check:catalog`; discovery checks; TypeScript; `npm run build`; and output quality checks. The rebuild reproduced 787 products / 2,852 in-stock options and the one-URL sitemap without collecting new inventory or performing research.
 
@@ -12,7 +12,7 @@ Ten live files were compared: source catalog, research, status, CSV, generated b
 
 ## Clean-machine rebuild
 
-1. Clone the selected approved revision into a new directory. This audit's updated guide is on `codex/recovery-verification-20261204` until separately incorporated into main.
+1. Clone the selected approved revision into a new directory. Choose a revision containing this guide; the recovery-only integration into main does not change the approved website/data inputs.
 2. Use Node 22 (verified here with 22.23.3) and `npm ci`. GitHub validation and Cloudflare production use the Node 22 family.
 3. Run `node scripts/check-react-peers.mjs`, `node --test scripts/check-react-peers.test.mjs`, `npm run check:catalog`, `node scripts/test-discovery.mjs` and `npx --no-install tsc --noEmit`.
 4. Set `SITE_URL=https://bcremixed.ispithotfire.com`. For analytics parity, recover the existing public `NEXT_PUBLIC_CF_WEB_ANALYTICS_TOKEN` from the Cloudflare production build setting; keep that token out of source Git as required by README. The audit omitted this optional token, so it did not verify analytics.
@@ -33,6 +33,6 @@ Validate restored data and permissions before resuming a separately authorized p
 
 ## Preservation and release boundaries
 
-Keep credentials, private preferences/bike records, copied retailer pages/images and review articles outside this public repository. Recovery documentation is synchronized on a non-production branch with `[CF-Pages-Skip]`, which suppresses a provider deployment without changing settings: https://developers.cloudflare.com/pages/configuration/git-integration/github-integration/#skipping-a-build-via-a-commit-message.
+Keep credentials, private preferences/bike records, copied retailer pages/images and review articles outside this public repository. Recovery-only commits, including the owner-approved merge into main, use `[CF-Pages-Skip]` to suppress a provider deployment without changing settings: https://developers.cloudflare.com/pages/configuration/git-integration/github-integration/#skipping-a-build-via-a-commit-message.
 
 No source/runtime behavior, live data, refresh schedule, DNS, analytics setting or deployment integration changed in this audit. Future merges, releases and provider restoration retain their approval boundaries.
