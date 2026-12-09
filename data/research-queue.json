@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T20:29:41.595Z",
+  "generatedAt": "2026-12-09T23:30:34.127Z",
   "trigger": "new-parent-products",
   "maxNewModels": 5,
   "pending": [
@@ -4901,6 +4901,76 @@
       "reference": 290,
       "url": "https://bikecloset.com/product/q36-5-dottore-grid-skin-jersey/?attribute_pa_color=australian-green&attribute_pa_size=s",
       "detectedAt": "2026-12-03T10:18:47.580Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1814399,
+      "productId": 1814398,
+      "name": "Castelli Endurance 3 LE Bibshort",
+      "price": 109,
+      "reference": 180,
+      "url": "https://bikecloset.com/product/castelli-endurance-le-bibshort/?attribute_pa_color=010-black-red&attribute_pa_size=s",
+      "detectedAt": "2026-12-09T23:30:34.127Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1725190,
+      "productId": 1725190,
+      "name": "Pirelli PZero Race 700x30C Folding Clincher Black Made in Italy",
+      "price": 94.9,
+      "reference": 94.9,
+      "url": "https://bikecloset.com/product/pirelli-pzero-race-700x30c-folding-clincher-black-made-in-italy/",
+      "detectedAt": "2026-12-09T23:30:34.127Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1814385,
+      "productId": 1814385,
+      "name": "Pirelli P ZERO Road 700x32mm Black Clincher",
+      "price": 72.9,
+      "reference": 72.9,
+      "url": "https://bikecloset.com/product/pirelli-p-zero-road-700x32mm-black-clincher/",
+      "detectedAt": "2026-12-09T23:30:34.127Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1814383,
+      "productId": 1814383,
+      "name": "Pirelli P ZERO Road 700x30mm Black Clincher",
+      "price": 72.9,
+      "reference": 72.9,
+      "url": "https://bikecloset.com/product/pirelli-p-zero-road-700x30mm-black-clincher/",
+      "detectedAt": "2026-12-09T23:30:34.127Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1814381,
+      "productId": 1814381,
+      "name": "Pirelli P ZERO Road 700x28mm Black Clincher",
+      "price": 72.9,
+      "reference": 72.9,
+      "url": "https://bikecloset.com/product/pirelli-p-zero-road-700x28mm-black-clincher/",
+      "detectedAt": "2026-12-09T23:30:34.127Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1814379,
+      "productId": 1814379,
+      "name": "Pirelli P7 Sport 700x32mm Black Clincher",
+      "price": 58.9,
+      "reference": 58.9,
+      "url": "https://bikecloset.com/product/pirelli-p7-sport-700x32mm-black-clincher/",
+      "detectedAt": "2026-12-09T23:30:34.127Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1814377,
+      "productId": 1814377,
+      "name": "Pirelli P7 Sport 700x28mm Black Clincher",
+      "price": 58.9,
+      "reference": 58.9,
+      "url": "https://bikecloset.com/product/pirelli-p7-sport-700x28mm-black-clincher/",
+      "detectedAt": "2026-12-09T23:30:34.127Z",
       "status": "awaiting-research"
     }
   ],
