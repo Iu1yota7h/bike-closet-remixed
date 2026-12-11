@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T23:30:34.127Z",
+  "generatedAt": "2026-12-11T01:36:16.468Z",
   "trigger": "new-parent-products",
   "maxNewModels": 5,
   "pending": [
@@ -4971,6 +4971,46 @@
       "reference": 58.9,
       "url": "https://bikecloset.com/product/pirelli-p7-sport-700x28mm-black-clincher/",
       "detectedAt": "2026-12-09T23:30:34.127Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1814736,
+      "productId": 1814723,
+      "name": "Endura FS260 Short II Black",
+      "price": 72.5,
+      "reference": 145,
+      "url": "https://bikecloset.com/product/endura-fs260-short-ii-black/?attribute_pa_color=black&attribute_pa_size=xs",
+      "detectedAt": "2026-12-11T01:36:16.468Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1814730,
+      "productId": 1814722,
+      "name": "Endura FS260 Bibshort II Black",
+      "price": 90,
+      "reference": 180,
+      "url": "https://bikecloset.com/product/endura-fs260-bibshort-ii-black/?attribute_pa_color=black&attribute_pa_size=xs",
+      "detectedAt": "2026-12-11T01:36:16.468Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1814724,
+      "productId": 1814721,
+      "name": "Endura FS260-Pro Thermo Bibtight II Black",
+      "price": 100,
+      "reference": 200,
+      "url": "https://bikecloset.com/product/endura-fs260-pro-thermo-bibtight-ii-black/?attribute_pa_color=black&attribute_pa_size=s",
+      "detectedAt": "2026-12-11T01:36:16.468Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1814702,
+      "productId": 1814701,
+      "name": "Assos EQUIPE RS JOHDAH Ultraz Winter Jacket S11 EVO",
+      "price": 810,
+      "reference": 810,
+      "url": "https://bikecloset.com/product/assos-equipe-rs-johdah-ultraz-winter-jacket-s11-evo/?attribute_pa_color=black-series&attribute_pa_size=s",
+      "detectedAt": "2026-12-11T01:36:16.468Z",
       "status": "awaiting-research"
     }
   ],
