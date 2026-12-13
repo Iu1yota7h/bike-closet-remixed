@@ -4964,3 +4964,17 @@
 {"at":"2026-12-12T01:33:53.681Z","id":1783291,"previousPrice":49.99,"price":49.99,"previousStock":true,"stock":false,"event":"baseline"}
 {"at":"2026-12-12T01:33:53.681Z","id":1750314,"previousPrice":49.99,"price":49.99,"previousStock":true,"stock":false,"event":"baseline"}
 {"at":"2026-12-12T01:33:53.681Z","id":1694017,"previousPrice":99.99,"price":99.99,"previousStock":true,"stock":false,"event":"baseline"}
+{"at":"2026-12-13T00:10:33.827Z","id":1769552,"previousPrice":99,"price":190,"previousStock":false,"stock":false,"event":"price-rise"}
+{"at":"2026-12-13T00:10:33.827Z","id":1767560,"previousPrice":249.99,"price":500,"previousStock":true,"stock":true,"event":"price-rise"}
+{"at":"2026-12-13T00:10:33.827Z","id":1735730,"previousPrice":99,"price":190,"previousStock":false,"stock":false,"event":"price-rise"}
+{"at":"2026-12-13T00:10:33.827Z","id":1812623,"previousPrice":228,"price":228,"previousStock":true,"stock":false,"event":"baseline"}
+{"at":"2026-12-13T00:10:33.827Z","id":1802607,"previousPrice":100,"price":100,"previousStock":true,"stock":false,"event":"baseline"}
+{"at":"2026-12-13T00:10:33.827Z","id":1775832,"previousPrice":350,"price":600,"previousStock":true,"stock":true,"event":"price-rise"}
+{"at":"2026-12-13T00:10:33.827Z","id":1775830,"previousPrice":350,"price":600,"previousStock":true,"stock":true,"event":"price-rise"}
+{"at":"2026-12-13T00:10:33.827Z","id":1775831,"previousPrice":350,"price":600,"previousStock":true,"stock":true,"event":"price-rise"}
+{"at":"2026-12-13T00:10:33.827Z","id":1754741,"previousPrice":279,"price":470,"previousStock":false,"stock":false,"event":"price-rise"}
+{"at":"2026-12-13T00:10:33.827Z","id":1725750,"previousPrice":279,"price":470,"previousStock":false,"stock":false,"event":"price-rise"}
+{"at":"2026-12-13T00:10:33.827Z","id":1725753,"previousPrice":279,"price":470,"previousStock":false,"stock":false,"event":"price-rise"}
+{"at":"2026-12-13T00:10:33.827Z","id":1725752,"previousPrice":279,"price":470,"previousStock":true,"stock":true,"event":"price-rise"}
+{"at":"2026-12-13T00:10:33.827Z","id":1725751,"previousPrice":279,"price":470,"previousStock":true,"stock":true,"event":"price-rise"}
+{"at":"2026-12-13T00:10:33.827Z","id":1442048,"previousPrice":219,"price":219,"previousStock":true,"stock":false,"event":"baseline"}
