@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T23:50:36.967Z",
+  "generatedAt": "2026-12-15T05:09:45.486Z",
   "trigger": "new-parent-products",
   "maxNewModels": 5,
   "pending": [
@@ -5011,6 +5011,66 @@
       "reference": 810,
       "url": "https://bikecloset.com/product/assos-equipe-rs-johdah-ultraz-winter-jacket-s11-evo/?attribute_pa_color=black-series&attribute_pa_size=s",
       "detectedAt": "2026-12-11T01:36:16.468Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1815290,
+      "productId": 1815289,
+      "name": "Silca TPU Road Tube 700 x 24-43mm",
+      "price": 39,
+      "reference": 39,
+      "url": "https://bikecloset.com/product/silca-tpu-road-tube-700-x-24-43mm/?attribute_valve-length=50mm",
+      "detectedAt": "2026-12-15T05:09:45.486Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1815282,
+      "productId": 1815281,
+      "name": "Silca Protocol RCR Road Tire",
+      "price": 99,
+      "reference": 99,
+      "url": "https://bikecloset.com/product/silca-protocol-rcr-road-tire/?attribute_size=700+x+29mm",
+      "detectedAt": "2026-12-15T05:09:45.486Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1815272,
+      "productId": 1815271,
+      "name": "Silca Protocol RCG-4 Gravel Tire",
+      "price": 99,
+      "reference": 99,
+      "url": "https://bikecloset.com/product/silca-protocol-rcg-4-gravel-tire/?attribute_size=700+x+45mm",
+      "detectedAt": "2026-12-15T05:09:45.486Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1815263,
+      "productId": 1815262,
+      "name": "Silca Protocol RCG-3 Gravel Tire",
+      "price": 99,
+      "reference": 99,
+      "url": "https://bikecloset.com/product/silca-protocol-rcg-3-gravel-tire/?attribute_size=700+x+45mm",
+      "detectedAt": "2026-12-15T05:09:45.486Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1815253,
+      "productId": 1815252,
+      "name": "Silca Protocol RCG-1 Gravel Tire",
+      "price": 99,
+      "reference": 99,
+      "url": "https://bikecloset.com/product/silca-protocol-rcg-1-gravel-tire/?attribute_size=700+x+45mm",
+      "detectedAt": "2026-12-15T05:09:45.486Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1757685,
+      "productId": 1757679,
+      "name": "Assos EQUIPE RS JOHDAH ULTRAZ WINTER BIB TIGHTS S11",
+      "price": 500,
+      "reference": 500,
+      "url": "https://bikecloset.com/product/assos-equipe-rs-johdah-ultraz-winter-bib-tights-s11/?attribute_pa_color=black-series&attribute_pa_size=s",
+      "detectedAt": "2026-12-15T05:09:45.486Z",
       "status": "awaiting-research"
     }
   ],
