@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T15:04:08.265Z",
+  "generatedAt": "2026-12-19T14:13:11.793Z",
   "trigger": "new-parent-products",
   "maxNewModels": 5,
   "pending": [
@@ -5071,6 +5071,26 @@
       "reference": 500,
       "url": "https://bikecloset.com/product/assos-equipe-rs-johdah-ultraz-winter-bib-tights-s11/?attribute_pa_color=black-series&attribute_pa_size=s",
       "detectedAt": "2026-12-15T05:09:45.486Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1815954,
+      "productId": 1815953,
+      "name": "Louis Garneau Sprint Tri Shorts",
+      "price": 19.99,
+      "reference": 89.99,
+      "url": "https://bikecloset.com/product/louis-garneau-sprint-tri-shorts/?attribute_pa_color=black&attribute_pa_size=xl",
+      "detectedAt": "2026-12-19T14:13:11.793Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1661341,
+      "productId": 1661335,
+      "name": "Louis Garneau Pacer Bib",
+      "price": 49.99,
+      "reference": 169.99,
+      "url": "https://bikecloset.com/product/pacer-bib/?attribute_pa_color=black-classic-course&attribute_pa_size=s",
+      "detectedAt": "2026-12-19T14:13:11.793Z",
       "status": "awaiting-research"
     }
   ],
