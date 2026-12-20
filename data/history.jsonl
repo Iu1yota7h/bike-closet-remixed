@@ -5299,3 +5299,15 @@
 {"at":"2026-12-19T14:13:11.793Z","id":842848,"previousPrice":219,"price":219,"previousStock":false,"stock":true,"event":"restock"}
 {"at":"2026-12-19T14:13:11.793Z","id":842844,"previousPrice":219,"price":219,"previousStock":false,"stock":true,"event":"restock"}
 {"at":"2026-12-19T14:13:11.793Z","id":842838,"previousPrice":219,"price":219,"previousStock":false,"stock":true,"event":"restock"}
+{"at":"2026-12-20T14:35:21.660Z","id":1780796,"previousPrice":44.99,"price":44.99,"previousStock":true,"stock":false,"event":"baseline"}
+{"at":"2026-12-20T14:35:21.660Z","id":1753779,"previousPrice":12.99,"price":12.99,"previousStock":true,"stock":false,"event":"baseline"}
+{"at":"2026-12-20T14:35:21.660Z","id":1808857,"previousPrice":34.99,"price":34.99,"previousStock":true,"stock":false,"event":"baseline"}
+{"at":"2026-12-20T14:35:21.660Z","id":1800723,"previousPrice":1099,"price":1099,"previousStock":true,"stock":false,"event":"baseline"}
+{"at":"2026-12-20T14:35:21.660Z","id":1790400,"previousPrice":99.99,"price":99.99,"previousStock":true,"stock":false,"event":"baseline"}
+{"at":"2026-12-20T14:35:21.660Z","id":1783337,"previousPrice":39.99,"price":39.99,"previousStock":true,"stock":false,"event":"baseline"}
+{"at":"2026-12-20T14:35:21.660Z","id":1782483,"previousPrice":270,"price":270,"previousStock":true,"stock":false,"event":"baseline"}
+{"at":"2026-12-20T14:35:21.660Z","id":1775306,"previousPrice":1499,"price":1499,"previousStock":true,"stock":false,"event":"baseline"}
+{"at":"2026-12-20T14:35:21.660Z","id":1753661,"previousPrice":999,"price":999,"previousStock":true,"stock":false,"event":"baseline"}
+{"at":"2026-12-20T14:35:21.660Z","id":1750263,"previousPrice":29.99,"price":29.99,"previousStock":true,"stock":false,"event":"baseline"}
+{"at":"2026-12-20T14:35:21.660Z","id":1661341,"previousPrice":49.99,"price":49.99,"previousStock":true,"stock":false,"event":"baseline"}
+{"at":"2026-12-20T14:35:21.660Z","id":1648923,"previousPrice":99,"price":99,"previousStock":true,"stock":false,"event":"baseline"}
