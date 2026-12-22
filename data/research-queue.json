@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T17:58:47.450Z",
+  "generatedAt": "2026-12-22T15:56:30.639Z",
   "trigger": "new-parent-products",
   "maxNewModels": 5,
   "pending": [
@@ -5091,6 +5091,196 @@
       "reference": 169.99,
       "url": "https://bikecloset.com/product/pacer-bib/?attribute_pa_color=black-classic-course&attribute_pa_size=s",
       "detectedAt": "2026-12-19T14:13:11.793Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1816475,
+      "productId": 1816474,
+      "name": "Assos EQUIPE R Bib Shorts S11 A/50 Robust Grey",
+      "price": 156,
+      "reference": 260,
+      "url": "https://bikecloset.com/product/assos-equipe-r-bib-shorts-s11-a-50-robust-grey/?attribute_pa_color=robust-grey&attribute_pa_size=xs",
+      "detectedAt": "2026-12-22T15:56:30.639Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1816463,
+      "productId": 1816462,
+      "name": "Assos DYORA RS (SCA RS) Women’s EF Jersey S11 – WE RIDE IN PEACE",
+      "price": 159,
+      "reference": 265,
+      "url": "https://bikecloset.com/product/assos-dyora-rs-sca-rs-womens-ef-jersey-s11-we-ride-in-peace/?attribute_pa_color=pink&attribute_pa_size=l",
+      "detectedAt": "2026-12-22T15:56:30.639Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1816448,
+      "productId": 1816447,
+      "name": "Assos EQUIPE R Jersey S11 A/50 Solid Clay",
+      "price": 126,
+      "reference": 210,
+      "url": "https://bikecloset.com/product/assos-equipe-r-jersey-s11-a-50-solid-clay/?attribute_pa_color=solid-clay&attribute_pa_size=xs",
+      "detectedAt": "2026-12-22T15:56:30.639Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1816438,
+      "productId": 1816437,
+      "name": "Assos DYORA R Jersey S11 We are the A Moka Brown",
+      "price": 117,
+      "reference": 195,
+      "url": "https://bikecloset.com/product/assos-dyora-r-jersey-s11-we-are-the-a-moka-brown/?attribute_pa_color=moka-brown&attribute_pa_size=m",
+      "detectedAt": "2026-12-22T15:56:30.639Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1816425,
+      "productId": 1816424,
+      "name": "Assos DYORA R Jersey S11 A/50 Solid Clay",
+      "price": 126,
+      "reference": 210,
+      "url": "https://bikecloset.com/product/assos-dyora-r-jersey-s11-a-50-solid-clay/?attribute_pa_color=solid-clay&attribute_pa_size=xs",
+      "detectedAt": "2026-12-22T15:56:30.639Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1816412,
+      "productId": 1816411,
+      "name": "Assos EQUIPE R Men’s Spring Fall Gilet S11 EF (WE RIDE IN PEACE)",
+      "price": 150,
+      "reference": 250,
+      "url": "https://bikecloset.com/product/assos-equipe-r-mens-spring-fall-gilet-s11-ef-we-ride-in-peace/?attribute_pa_color=pink&attribute_pa_size=xs",
+      "detectedAt": "2026-12-22T15:56:30.639Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1816399,
+      "productId": 1816398,
+      "name": "Assos UMA GT Jersey S11 EVO EF 2026",
+      "price": 114,
+      "reference": 190,
+      "url": "https://bikecloset.com/product/assos-uma-gt-jersey-s11-evo-ef-2026/?attribute_pa_color=pink&attribute_pa_size=l",
+      "detectedAt": "2026-12-22T15:56:30.639Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1816387,
+      "productId": 1816386,
+      "name": "Assos UMA GTV Jersey S11",
+      "price": 141,
+      "reference": 235,
+      "url": "https://bikecloset.com/product/assos-uma-gtv-jersey-s11/?attribute_pa_color=deadly-berry&attribute_pa_size=l",
+      "detectedAt": "2026-12-22T15:56:30.639Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1816361,
+      "productId": 1816360,
+      "name": "Assos UMA GT Jersey S11 EVO",
+      "price": 102,
+      "reference": 170,
+      "url": "https://bikecloset.com/product/assos-uma-gt-jersey-s11-evo/?attribute_pa_color=blossom-pink&attribute_pa_size=xs",
+      "detectedAt": "2026-12-22T15:56:30.639Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1816335,
+      "productId": 1816334,
+      "name": "Assos RSR Speed Gloves S11 White Series",
+      "price": 63,
+      "reference": 105,
+      "url": "https://bikecloset.com/product/assos-rsr-speed-gloves-s11-white-series/?attribute_pa_color=white-series&attribute_pa_size=xs",
+      "detectedAt": "2026-12-22T15:56:30.639Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1816329,
+      "productId": 1816328,
+      "name": "Assos RS Gloves TARGA Black Series",
+      "price": 54,
+      "reference": 90,
+      "url": "https://bikecloset.com/product/assos-rs-gloves-targa-black-series/?attribute_pa_color=black-series&attribute_pa_size=s",
+      "detectedAt": "2026-12-22T15:56:30.639Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1816289,
+      "productId": 1816288,
+      "name": "Giro Men’s Ambient Jacket",
+      "price": 79.99,
+      "reference": 249.95,
+      "url": "https://bikecloset.com/product/giro-mens-ambient-jacket/?attribute_pa_size=m",
+      "detectedAt": "2026-12-22T15:56:30.639Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1816283,
+      "productId": 1816282,
+      "name": "Giro Men’s Base Liner Storage Vest",
+      "price": 29.99,
+      "reference": 64.95,
+      "url": "https://bikecloset.com/product/giro-mens-base-liner-storage-vest/?attribute_pa_size=xl",
+      "detectedAt": "2026-12-22T15:56:30.639Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1816272,
+      "productId": 1816270,
+      "name": "Giro Empire SLX II",
+      "price": 139,
+      "reference": 399.95,
+      "url": "https://bikecloset.com/product/giro-empire-slx-ii/?attribute_pa_color=black&attribute_pa_size=44",
+      "detectedAt": "2026-12-22T15:56:30.639Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1816261,
+      "productId": 1816260,
+      "name": "Giro Empire SLX Carbon Black",
+      "price": 99,
+      "reference": 375,
+      "url": "https://bikecloset.com/product/giro-empire-slx-carbon-black/?attribute_pa_size=42-5",
+      "detectedAt": "2026-12-22T15:56:30.639Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1816548,
+      "productId": 1816548,
+      "name": "DMT KR0 Grey/Grey 43 (Open Box – Scratch)",
+      "price": 99,
+      "reference": 519.99,
+      "url": "https://bikecloset.com/product/dmt-kr0-grey-grey-43-open-box-scratch/",
+      "detectedAt": "2026-12-22T15:56:30.639Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1816546,
+      "productId": 1816546,
+      "name": "Fizik Vento Stabilita Carbon Black/Yellow 42.5 (Open Box – Scratch)",
+      "price": 79,
+      "reference": 399.99,
+      "url": "https://bikecloset.com/product/fizik-vento-stabilita-carbon-black-yellow-42-5-open-box-scratch/",
+      "detectedAt": "2026-12-22T15:56:30.639Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1816545,
+      "productId": 1816545,
+      "name": "DMT KR0 Grey/Grey 44.5 (Open Box – Scratch)",
+      "price": 99,
+      "reference": 519.99,
+      "url": "https://bikecloset.com/product/dmt-kr0-grey-grey-44-5-open-box-scratch/",
+      "detectedAt": "2026-12-22T15:56:30.639Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1816544,
+      "productId": 1816544,
+      "name": "Sidi Genius 10 Mega Black/Grey 44 (Open Box – Scratch)",
+      "price": 99,
+      "reference": 349.99,
+      "url": "https://bikecloset.com/product/sidi-genius-10-mega-black-grey-44-open-box-scratch/",
+      "detectedAt": "2026-12-22T15:56:30.639Z",
       "status": "awaiting-research"
     }
   ],
