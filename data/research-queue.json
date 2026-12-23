@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:56:30.639Z",
+  "generatedAt": "2026-12-23T15:50:41.821Z",
   "trigger": "new-parent-products",
   "maxNewModels": 5,
   "pending": [
@@ -5281,6 +5281,16 @@
       "reference": 349.99,
       "url": "https://bikecloset.com/product/sidi-genius-10-mega-black-grey-44-open-box-scratch/",
       "detectedAt": "2026-12-22T15:56:30.639Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1816792,
+      "productId": 1816791,
+      "name": "Giro Men’s Cascade Insulated Jacket Light Trail Green",
+      "price": 49.99,
+      "reference": 269.95,
+      "url": "https://bikecloset.com/product/giro-mens-cascade-insulated-jacket-light-trail-green/?attribute_pa_size=l",
+      "detectedAt": "2026-12-23T15:50:41.821Z",
       "status": "awaiting-research"
     }
   ],
