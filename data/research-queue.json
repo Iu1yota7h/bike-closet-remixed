@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:45:46.166Z",
+  "generatedAt": "2026-12-25T15:47:08.615Z",
   "trigger": "new-parent-products",
   "maxNewModels": 5,
   "pending": [
@@ -5291,6 +5291,16 @@
       "reference": 269.95,
       "url": "https://bikecloset.com/product/giro-mens-cascade-insulated-jacket-light-trail-green/?attribute_pa_size=l",
       "detectedAt": "2026-12-23T15:50:41.821Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1817131,
+      "productId": 1817130,
+      "name": "Giro Men’s Chrono Thermal LS Jersey Vermillion",
+      "price": 39.99,
+      "reference": 139.95,
+      "url": "https://bikecloset.com/product/giro-mens-chrono-thermal-ls-jersey-vermillion/?attribute_pa_size=m",
+      "detectedAt": "2026-12-25T15:47:08.615Z",
       "status": "awaiting-research"
     }
   ],
