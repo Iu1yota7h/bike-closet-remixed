@@ -5559,3 +5559,9 @@
 {"at":"2026-12-25T15:47:08.615Z","id":1698442,"previousPrice":49.99,"price":519.99,"previousStock":false,"stock":false,"event":"price-rise"}
 {"at":"2026-12-25T15:47:08.615Z","id":1661994,"previousPrice":99,"price":99,"previousStock":true,"stock":false,"event":"baseline"}
 {"at":"2026-12-25T15:47:08.615Z","id":1636424,"previousPrice":75,"price":75,"previousStock":false,"stock":true,"event":"restock"}
+{"at":"2026-12-26T14:57:35.892Z","id":1773102,"previousPrice":155,"price":99,"previousStock":true,"stock":true,"event":"price-drop"}
+{"at":"2026-12-26T14:57:35.892Z","id":1812250,"previousPrice":114,"price":114,"previousStock":true,"stock":false,"event":"baseline"}
+{"at":"2026-12-26T14:57:35.892Z","id":1754063,"previousPrice":59.99,"price":59.99,"previousStock":true,"stock":false,"event":"baseline"}
+{"at":"2026-12-26T14:57:35.892Z","id":1698486,"previousPrice":99.99,"price":99.99,"previousStock":true,"stock":false,"event":"baseline"}
+{"at":"2026-12-26T14:57:35.892Z","id":1528743,"previousPrice":179.99,"price":179.99,"previousStock":true,"stock":false,"event":"baseline"}
+{"at":"2026-12-26T14:57:35.892Z","id":903025,"previousPrice":99.99,"price":99.99,"previousStock":true,"stock":false,"event":"baseline"}
