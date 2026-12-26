@@ -1,0 +1,10 @@
+version = 1
+name = "bike-closet-remixed"
+
+[setup]
+script = "npm ci"
+
+[[actions]]
+name = "Run"
+icon = "run"
+command = "npm run dev -- --host 127.0.0.1"
