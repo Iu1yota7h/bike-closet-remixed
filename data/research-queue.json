@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T16:57:09.767Z",
+  "generatedAt": "2026-12-31T16:28:00.292Z",
   "trigger": "new-parent-products",
   "maxNewModels": 5,
   "pending": [
@@ -5301,6 +5301,16 @@
       "reference": 139.95,
       "url": "https://bikecloset.com/product/giro-mens-chrono-thermal-ls-jersey-vermillion/?attribute_pa_size=m",
       "detectedAt": "2026-12-25T15:47:08.615Z",
+      "status": "awaiting-research"
+    },
+    {
+      "id": 1752543,
+      "productId": 1752543,
+      "name": "Fizik TEMPO ARGO R5 150 MM BLACK",
+      "price": 69.99,
+      "reference": 119.99,
+      "url": "https://bikecloset.com/product/fizik-tempo-argo-r5-150-mm-black/",
+      "detectedAt": "2026-12-31T16:28:00.292Z",
       "status": "awaiting-research"
     }
   ],
